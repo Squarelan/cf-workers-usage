@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:08:15.456Z",
+  "updatedAt": "2026-11-30T04:15:08.620Z",
   "data": [
     {
       "dimensions": {
@@ -19,16 +19,6 @@
       "sum": {
         "errors": 0,
         "requests": 60
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:48:37Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -53,22 +43,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-17T18:56:24Z",
-        "scriptName": "subscription-manager-new"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 40
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-26T15:33:35Z",
         "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-17T18:56:24Z",
+        "scriptName": "subscription-manager-new"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 40
       }
     },
     {
@@ -403,7 +393,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T21:51:14Z",
+        "datetime": "2026-11-04T09:43:05Z",
         "scriptName": "emby"
       },
       "sum": {
@@ -413,7 +403,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-04T09:43:05Z",
+        "datetime": "2026-11-12T21:51:14Z",
         "scriptName": "emby"
       },
       "sum": {
@@ -1433,6 +1423,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-30T01:47:26Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-17T08:30:22Z",
         "scriptName": "ldc-shop"
       },
@@ -1529,16 +1529,6 @@
       "sum": {
         "errors": 0,
         "requests": 30
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:39:39Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -1683,28 +1673,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T01:36:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-06T06:09:08Z",
         "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:05:32Z",
-        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -2383,8 +2353,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T01:15:47Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-04T16:00:10Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -2393,8 +2363,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-04T16:00:10Z",
-        "scriptName": "subscription-manager-new"
+        "datetime": "2026-11-08T01:15:47Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -2413,7 +2383,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-10T15:19:04Z",
+        "datetime": "2026-11-12T07:16:36Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -2423,7 +2393,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T07:16:36Z",
+        "datetime": "2026-11-10T15:19:04Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -2963,7 +2933,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-03T10:49:33Z",
+        "datetime": "2026-10-31T22:19:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -2973,7 +2943,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T22:19:33Z",
+        "datetime": "2026-11-03T10:49:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -2993,22 +2963,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T10:33:27Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-15T02:05:18Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-06T10:33:27Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -3135,16 +3105,6 @@
       "dimensions": {
         "datetime": "2026-11-22T09:52:35Z",
         "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-30T23:50:24Z",
-        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -3553,22 +3513,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T23:08:29Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-19T22:49:02Z",
         "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-02T23:08:29Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -3653,8 +3613,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T20:54:14Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-19T18:18:28Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -3663,8 +3623,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-19T18:18:28Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-07T20:54:14Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -3943,6 +3903,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-12T23:24:29Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 80
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-04T00:53:07Z",
         "scriptName": "ldc-shop"
       },
@@ -3959,16 +3929,6 @@
       "sum": {
         "errors": 0,
         "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-12T23:24:29Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 80
       }
     },
     {
@@ -4215,16 +4175,6 @@
       "dimensions": {
         "datetime": "2026-11-05T16:49:07Z",
         "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:57:38Z",
-        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -4493,8 +4443,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T05:43:27Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-16T08:32:18Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -4503,8 +4453,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-16T08:32:18Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-28T05:43:27Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -5043,22 +4993,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-04T15:44:42Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-09T03:14:40Z",
         "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-04T15:44:42Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -5293,28 +5243,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-30T23:50:21Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-11T18:01:00Z",
         "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:05:52Z",
-        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -5603,8 +5533,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T16:40:28Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-22T13:07:11Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -5613,8 +5543,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-22T13:07:11Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-14T16:40:28Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -6173,22 +6103,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-21T08:45:15Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-18T23:05:59Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-21T08:45:15Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -6219,16 +6149,6 @@
       "sum": {
         "errors": 0,
         "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:39:38Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
       }
     },
     {
@@ -6473,8 +6393,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T07:00:14Z",
-        "scriptName": "subscription-manager-new"
+        "datetime": "2026-11-07T22:42:14Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -6483,8 +6403,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T22:42:14Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-07T07:00:14Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -6623,22 +6543,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-19T11:44:37Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 110
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-04T20:13:08Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-19T11:44:37Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 110
       }
     },
     {
@@ -7513,22 +7433,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-04T08:58:42Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-14T22:46:21Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-04T08:58:42Z",
+        "scriptName": "private-config"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -7653,16 +7573,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:48:27Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-29T12:28:27Z",
         "scriptName": "emby"
       },
@@ -7703,8 +7613,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-16T04:54:24Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-01T10:15:20Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -7713,8 +7623,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-01T10:15:20Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-16T04:54:24Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -7843,22 +7753,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-05T16:48:46Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-12T15:19:34Z",
         "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-05T16:48:46Z",
+        "scriptName": "private-config"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -8283,11 +8193,11 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T17:46:33Z",
+        "datetime": "2026-11-15T13:36:21Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
-        "errors": 0,
+        "errors": 10,
         "requests": 10
       }
     },
@@ -8303,11 +8213,11 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-15T13:36:21Z",
+        "datetime": "2026-11-02T17:46:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
-        "errors": 10,
+        "errors": 0,
         "requests": 10
       }
     },
@@ -8319,16 +8229,6 @@
       "sum": {
         "errors": 0,
         "requests": 70
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-30T23:35:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -8383,16 +8283,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:44:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-04T07:27:27Z",
         "scriptName": "emby"
       },
@@ -8403,7 +8293,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T12:18:26Z",
+        "datetime": "2026-11-06T10:09:14Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -8413,7 +8303,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T10:09:14Z",
+        "datetime": "2026-11-14T12:18:26Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -8703,8 +8593,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-09T17:11:11Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-10T00:25:04Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -8713,8 +8603,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-10T00:25:04Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-09T17:11:11Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -9433,8 +9323,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-15T01:52:48Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-03T19:46:26Z",
+        "scriptName": "cloudflare-telegrambot"
       },
       "sum": {
         "errors": 0,
@@ -9443,8 +9333,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-03T19:46:26Z",
-        "scriptName": "cloudflare-telegrambot"
+        "datetime": "2026-11-15T01:52:48Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -10383,16 +10273,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-30T23:32:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-02T16:46:27Z",
         "scriptName": "private-config"
       },
@@ -10603,8 +10483,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T10:50:36Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-21T12:00:27Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -10613,8 +10493,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-21T12:00:27Z",
-        "scriptName": "subscription-manager-new"
+        "datetime": "2026-11-12T10:50:36Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -10843,7 +10723,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T09:41:15Z",
+        "datetime": "2026-10-31T21:20:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -10853,7 +10733,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T21:20:33Z",
+        "datetime": "2026-11-11T09:41:15Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -11443,22 +11323,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-15T01:02:21Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-28T04:07:56Z",
         "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-15T01:02:21Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -11829,16 +11709,6 @@
       "sum": {
         "errors": 0,
         "requests": 20
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T01:00:33Z",
-        "scriptName": "subscription-manager-new"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -12215,16 +12085,6 @@
       "dimensions": {
         "datetime": "2026-11-07T12:12:47Z",
         "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:41:13Z",
-        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -13013,16 +12873,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:34:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-11T10:55:15Z",
         "scriptName": "ldc-shop"
       },
@@ -13143,6 +12993,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-07T21:34:14Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-27T15:28:22Z",
         "scriptName": "emby"
       },
@@ -13155,16 +13015,6 @@
       "dimensions": {
         "datetime": "2026-10-31T18:09:00Z",
         "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-07T21:34:14Z",
-        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -13239,16 +13089,6 @@
       "sum": {
         "errors": 0,
         "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:45:00Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
       }
     },
     {
@@ -13483,18 +13323,18 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:41:01Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-22T07:50:16Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
-        "requests": 20
+        "requests": 10
       }
     },
     {
       "dimensions": {
-        "datetime": "2026-11-22T07:50:16Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-30T02:15:16Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -13763,32 +13603,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-30T23:50:37Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-23T02:43:11Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 30
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T02:12:13Z",
-        "scriptName": "subscription-manager-new"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 160
       }
     },
     {
@@ -14063,16 +13883,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:05:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-03T02:58:33Z",
         "scriptName": "ldc-shop"
       },
@@ -14083,7 +13893,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T15:30:12Z",
+        "datetime": "2026-10-31T18:09:33Z",
         "scriptName": "subscription-manager"
       },
       "sum": {
@@ -14093,7 +13903,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T18:09:33Z",
+        "datetime": "2026-11-14T15:30:12Z",
         "scriptName": "subscription-manager"
       },
       "sum": {
@@ -14213,22 +14023,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-23T12:48:09Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 70
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-15T02:00:41Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-23T12:48:09Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 70
       }
     },
     {
@@ -14703,16 +14513,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T02:25:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-08T17:47:02Z",
         "scriptName": "emby"
       },
@@ -15153,21 +14953,21 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-19T00:20:43Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-15T11:31:21Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 10,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-19T00:20:43Z",
+        "scriptName": "private-config"
+      },
+      "sum": {
+        "errors": 0,
         "requests": 10
       }
     },
@@ -15373,22 +15173,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T18:03:06Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-15T14:28:21Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 10,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-08T18:03:06Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -15569,16 +15369,6 @@
       "sum": {
         "errors": 0,
         "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:13:24Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
       }
     },
     {
@@ -15933,16 +15723,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T02:28:02Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-05T10:32:25Z",
         "scriptName": "subscription-manager"
       },
@@ -16013,7 +15793,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T08:07:33Z",
+        "datetime": "2026-11-07T10:41:14Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -16023,7 +15803,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T10:41:14Z",
+        "datetime": "2026-10-31T08:07:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -16079,16 +15859,6 @@
       "sum": {
         "errors": 0,
         "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-30T23:50:36Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
       }
     },
     {
@@ -16193,16 +15963,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:58:58Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-04T04:46:08Z",
         "scriptName": "ldc-shop"
       },
@@ -16244,16 +16004,6 @@
     {
       "dimensions": {
         "datetime": "2026-11-14T21:44:40Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:57:33Z",
         "scriptName": "emby"
       },
       "sum": {
@@ -16913,16 +16663,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T01:47:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-07T01:33:27Z",
         "scriptName": "private-config"
       },
@@ -17013,8 +16753,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-15T15:21:33Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-21T20:23:32Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -17023,8 +16763,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-21T20:23:32Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-15T15:21:33Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -17075,16 +16815,6 @@
       "dimensions": {
         "datetime": "2026-11-15T10:00:21Z",
         "scriptName": "subscription-manager-new"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:58:02Z",
-        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -17153,22 +16883,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T01:14:22Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 90
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-13T05:40:12Z",
         "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-08T01:14:22Z",
+        "scriptName": "subscription-manager"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 90
       }
     },
     {
@@ -17833,16 +17563,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-30T23:50:22Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-10T21:41:11Z",
         "scriptName": "subscription-manager-new"
       },
@@ -18203,8 +17923,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T11:42:25Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-13T00:02:36Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -18213,8 +17933,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-13T00:02:36Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-06T11:42:25Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -18483,16 +18203,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:40:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-28T05:43:45Z",
         "scriptName": "private-config"
       },
@@ -18573,22 +18283,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T01:40:08Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-22T07:50:31Z",
         "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-06T01:40:08Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -19283,8 +18993,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T16:52:30Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-09T15:18:48Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -19293,8 +19003,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-09T15:18:48Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-06T16:52:30Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -19443,6 +19153,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-11T11:51:52Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-06T15:58:15Z",
         "scriptName": "subscription-manager"
       },
@@ -19463,16 +19183,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T11:51:52Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-23T02:46:41Z",
         "scriptName": "emby"
       },
@@ -19483,8 +19193,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T21:21:04Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-14T18:52:57Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -19493,8 +19203,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T18:52:57Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-08T21:21:04Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -19513,22 +19223,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-23T02:47:08Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-20T05:50:11Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-23T02:47:08Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -19723,22 +19433,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-22T19:51:12Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-23T09:23:55Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-22T19:51:12Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -20833,22 +20543,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T19:44:09Z",
-        "scriptName": "subscription-manager-new"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-16T14:09:11Z",
         "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-12T19:44:09Z",
+        "scriptName": "subscription-manager-new"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -21103,16 +20813,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:59:24Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-18T05:07:33Z",
         "scriptName": "private-config"
       },
@@ -21195,16 +20895,6 @@
       "dimensions": {
         "datetime": "2026-11-12T03:09:15Z",
         "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-30T23:50:30Z",
-        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -22013,7 +21703,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T03:44:28Z",
+        "datetime": "2026-11-11T18:54:15Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -22023,7 +21713,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T18:54:15Z",
+        "datetime": "2026-11-14T03:44:28Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -22083,16 +21773,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:57:16Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-06T08:13:19Z",
         "scriptName": "subscription-manager"
       },
@@ -22143,8 +21823,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T23:08:03Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-09T20:23:04Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -22153,8 +21833,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-09T20:23:04Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-02T23:08:03Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -22543,16 +22223,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:19:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-06T17:08:39Z",
         "scriptName": "ldc-shop"
       },
@@ -22693,16 +22363,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-30T23:50:35Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-03T07:36:33Z",
         "scriptName": "ldc-shop"
       },
@@ -22793,12 +22453,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T00:55:14Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-17T16:46:23Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
-        "requests": 10
+        "requests": 70
       }
     },
     {
@@ -22823,7 +22483,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T07:14:14Z",
+        "datetime": "2026-11-08T00:55:14Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -22833,12 +22493,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-17T16:46:23Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-08T07:14:14Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
-        "requests": 70
+        "requests": 10
       }
     },
     {
@@ -23033,16 +22693,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T01:13:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-04T04:06:08Z",
         "scriptName": "ldc-shop"
       },
@@ -23163,8 +22813,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-04T08:08:03Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-08T17:10:02Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -23173,8 +22823,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T17:10:02Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-04T08:08:03Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -23309,6 +22959,16 @@
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-30T03:00:43Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 140
       }
     },
     {
@@ -23913,16 +23573,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:20:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-09T17:06:44Z",
         "scriptName": "emby"
       },
@@ -23953,22 +23603,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T17:11:57Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-09T01:32:27Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-08T17:11:57Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -24033,16 +23683,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:13:22Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-11T12:22:36Z",
         "scriptName": "emby"
       },
@@ -24065,16 +23705,6 @@
       "dimensions": {
         "datetime": "2026-11-25T00:30:35Z",
         "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:39:37Z",
-        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -24133,7 +23763,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T00:50:15Z",
+        "datetime": "2026-10-31T05:49:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -24143,7 +23773,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T05:49:33Z",
+        "datetime": "2026-11-02T00:50:15Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -24233,8 +23863,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-27T20:13:15Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-09T05:37:04Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -24243,8 +23873,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-09T05:37:04Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-27T20:13:15Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -24433,16 +24063,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:05:43Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-26T15:13:31Z",
         "scriptName": "subscription-manager-new"
       },
@@ -24485,16 +24105,6 @@
       "dimensions": {
         "datetime": "2026-11-06T20:14:14Z",
         "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:06:15Z",
-        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -24593,8 +24203,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T11:48:02Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-19T07:43:20Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -24603,8 +24213,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-19T07:43:20Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-06T11:48:02Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -24664,16 +24274,6 @@
     {
       "dimensions": {
         "datetime": "2026-11-02T14:51:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:28:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -24753,8 +24353,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-04T23:16:08Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-05T23:04:12Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -24763,8 +24363,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-05T23:04:12Z",
-        "scriptName": "subscription-manager-new"
+        "datetime": "2026-11-04T23:16:08Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -24953,8 +24553,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-03T06:35:23Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-12T03:36:15Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -24963,8 +24563,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T03:36:15Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-03T06:35:23Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -25293,8 +24893,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T18:28:04Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-02T21:17:33Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -25303,8 +24903,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T21:17:33Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-12T18:28:04Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -25533,26 +25133,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:58:21Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:06:21Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-05T17:12:48Z",
         "scriptName": "emby"
       },
@@ -25663,8 +25243,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-05T11:25:54Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-10-31T05:32:53Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -25673,8 +25253,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T05:32:53Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-05T11:25:54Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -25843,22 +25423,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-13T17:21:28Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-08T01:16:01Z",
         "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
         "requests": 40
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-13T17:21:28Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -25893,8 +25473,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T15:11:33Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-06T12:07:53Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -25923,8 +25503,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T12:07:53Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-10-31T15:11:33Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -25993,7 +25573,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-17T05:15:50Z",
+        "datetime": "2026-11-01T07:00:17Z",
         "scriptName": "emby"
       },
       "sum": {
@@ -26003,7 +25583,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-01T07:00:17Z",
+        "datetime": "2026-11-17T05:15:50Z",
         "scriptName": "emby"
       },
       "sum": {
@@ -26065,6 +25645,16 @@
       "dimensions": {
         "datetime": "2026-11-02T08:23:18Z",
         "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-30T02:28:29Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -26883,22 +26473,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-23T19:15:15Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-20T17:03:00Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-23T19:15:15Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -27103,8 +26693,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-20T17:12:10Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-07T07:01:14Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -27113,8 +26703,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T07:01:14Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-20T17:12:10Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -27193,12 +26783,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T18:13:08Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-14T06:54:21Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
-        "requests": 50
+        "requests": 20
       }
     },
     {
@@ -27213,12 +26803,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T06:54:21Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-08T18:13:08Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
-        "requests": 20
+        "requests": 50
       }
     },
     {
@@ -27553,16 +27143,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:39:57Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 50
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-08T14:06:03Z",
         "scriptName": "emby"
       },
@@ -27593,8 +27173,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-24T17:44:09Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-12T21:22:36Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -27603,8 +27183,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T21:22:36Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-24T17:44:09Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -27645,16 +27225,6 @@
       "dimensions": {
         "datetime": "2026-11-09T01:44:04Z",
         "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:59:18Z",
-        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -27983,7 +27553,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T21:39:11Z",
+        "datetime": "2026-11-11T03:00:51Z",
         "scriptName": "emby"
       },
       "sum": {
@@ -27993,7 +27563,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T03:00:51Z",
+        "datetime": "2026-10-31T21:39:11Z",
         "scriptName": "emby"
       },
       "sum": {
@@ -28363,22 +27933,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-13T10:14:51Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 80
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-11T18:00:57Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 40
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-13T10:14:51Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 80
       }
     },
     {
@@ -28473,7 +28043,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T11:04:36Z",
+        "datetime": "2026-11-06T14:38:14Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -28483,7 +28053,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T14:38:14Z",
+        "datetime": "2026-11-11T11:04:36Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -28553,16 +28123,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-27T08:05:24Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-14T09:39:20Z",
         "scriptName": "emby"
       },
@@ -28579,6 +28139,16 @@
       "sum": {
         "errors": 0,
         "requests": 40
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-27T08:05:24Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -29293,16 +28863,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:59:23Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-09T17:11:41Z",
         "scriptName": "emby"
       },
@@ -29323,22 +28883,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T01:16:01Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-02T05:17:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 10,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-08T01:16:01Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -29443,22 +29003,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T06:08:50Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 40
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-14T06:54:22Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 50
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-02T06:08:50Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 40
       }
     },
     {
@@ -29783,8 +29343,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T22:50:33Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-10-31T05:32:44Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -29793,8 +29353,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T05:32:44Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-02T22:50:33Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -30033,6 +29593,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-20T11:36:12Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-22T09:39:20Z",
         "scriptName": "subscription-manager"
       },
@@ -30049,16 +29619,6 @@
       "sum": {
         "errors": 0,
         "requests": 20
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-20T11:36:12Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -30153,16 +29713,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:39:50Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 50
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-18T12:58:41Z",
         "scriptName": "private-config"
       },
@@ -30183,8 +29733,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T09:52:14Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-24T08:11:07Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -30193,8 +29743,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-24T08:11:07Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-08T09:52:14Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -30863,22 +30413,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-01T17:56:53Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-10T17:34:04Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-01T17:56:53Z",
+        "scriptName": "private-config"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -31423,6 +30973,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-30T02:38:45Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-14T12:57:17Z",
         "scriptName": "subscription-manager"
       },
@@ -31463,12 +31023,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T21:06:50Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-21T20:14:47Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
-        "requests": 90
+        "requests": 30
       }
     },
     {
@@ -31483,17 +31043,17 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-21T20:14:47Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-28T21:06:50Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
-        "requests": 30
+        "requests": 90
       }
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T07:53:33Z",
+        "datetime": "2026-11-02T23:12:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -31503,7 +31063,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T23:12:33Z",
+        "datetime": "2026-10-31T07:53:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -31729,16 +31289,6 @@
       "sum": {
         "errors": 0,
         "requests": 20
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-30T23:50:27Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
       }
     },
     {
@@ -32783,16 +32333,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-30T23:50:34Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 80
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-19T19:16:39Z",
         "scriptName": "subscription-manager"
       },
@@ -32803,7 +32343,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-19T18:57:17Z",
+        "datetime": "2026-11-14T17:09:29Z",
         "scriptName": "subscription-manager"
       },
       "sum": {
@@ -32813,7 +32353,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T17:09:29Z",
+        "datetime": "2026-11-19T18:57:17Z",
         "scriptName": "subscription-manager"
       },
       "sum": {
@@ -33033,16 +32573,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:41:18Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-08T10:01:44Z",
         "scriptName": "ldc-shop"
       },
@@ -33088,16 +32618,6 @@
       },
       "sum": {
         "errors": 10,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:57:35Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
         "requests": 10
       }
     },
@@ -33903,8 +33423,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-01T20:39:33Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-22T02:26:57Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -33913,8 +33433,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-22T02:26:57Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-01T20:39:33Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -34263,8 +33783,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-13T01:08:36Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-14T13:32:58Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -34273,8 +33793,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T13:32:58Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-13T01:08:36Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -35303,8 +34823,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-04T22:41:43Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-15T15:07:49Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -35313,8 +34833,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-15T15:07:49Z",
-        "scriptName": "subscription-manager-new"
+        "datetime": "2026-11-04T22:41:43Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -35513,8 +35033,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T05:35:28Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-11T23:47:15Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -35523,8 +35043,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T23:47:15Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-06T05:35:28Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -36733,16 +36253,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:06:02Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-27T00:45:16Z",
         "scriptName": "ldc-shop"
       },
@@ -37313,8 +36823,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-16T08:21:21Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-18T05:07:37Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -37353,8 +36863,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-18T05:07:37Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-16T08:21:21Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -37533,16 +37043,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T03:46:15Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-06T02:39:08Z",
         "scriptName": "ldc-shop"
       },
@@ -37553,7 +37053,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-26T00:00:15Z",
+        "datetime": "2026-11-12T03:46:15Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -37573,22 +37073,22 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-26T00:00:15Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-28T08:02:43Z",
         "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
         "requests": 50
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:01:42Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -37973,22 +37473,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-01T09:29:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 10,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-04T22:29:37Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-01T09:29:33Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 10,
+        "requests": 10
       }
     },
     {
@@ -38213,12 +37713,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T10:32:26Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-02T03:39:33Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
-        "requests": 30
+        "requests": 10
       }
     },
     {
@@ -38233,12 +37733,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T03:39:33Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-06T10:32:26Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
-        "requests": 10
+        "requests": 30
       }
     },
     {
@@ -38323,22 +37823,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T21:39:08Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-19T07:43:31Z",
         "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-10-31T21:39:08Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -38773,27 +38273,17 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-30T23:19:07Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:06:11Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-14T05:44:28Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-10T09:18:56Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -38809,16 +38299,6 @@
       "sum": {
         "errors": 0,
         "requests": 20
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-10T09:18:56Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -38883,8 +38363,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T05:29:32Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-19T22:48:56Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -38893,8 +38373,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-19T22:48:56Z",
-        "scriptName": "private-config"
+        "datetime": "2026-10-31T05:29:32Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -39133,22 +38613,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-09T06:14:04Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-08T01:15:50Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 50
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-09T06:14:04Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -39783,8 +39263,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T23:30:16Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-21T11:57:11Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -39793,8 +39273,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-21T11:57:11Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-28T23:30:16Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -40283,22 +39763,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T01:14:09Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 110
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-08T00:49:14Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-08T01:14:09Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 110
       }
     },
     {
@@ -40594,16 +40074,6 @@
     {
       "dimensions": {
         "datetime": "2026-11-01T07:14:23Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:39:44Z",
         "scriptName": "emby"
       },
       "sum": {
@@ -41033,7 +40503,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-10T09:18:20Z",
+        "datetime": "2026-11-06T00:30:08Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -41043,7 +40513,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T00:30:08Z",
+        "datetime": "2026-11-10T09:18:20Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -41903,16 +41373,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:59:14Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-10T07:02:36Z",
         "scriptName": "emby"
       },
@@ -41975,16 +41435,6 @@
       "dimensions": {
         "datetime": "2026-11-13T11:13:36Z",
         "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:57:34Z",
-        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -42143,8 +41593,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-01T22:41:33Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-12T13:10:16Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -42153,8 +41603,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T13:10:16Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-01T22:41:33Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -42903,16 +42353,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:58:41Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-09T17:10:56Z",
         "scriptName": "subscription-manager"
       },
@@ -43463,8 +42903,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T16:07:36Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-10-31T15:33:17Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -43473,8 +42913,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T15:33:17Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-12T16:07:36Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -43515,16 +42955,6 @@
       "dimensions": {
         "datetime": "2026-11-13T08:17:36Z",
         "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:42:11Z",
-        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -43823,7 +43253,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-22T19:50:59Z",
+        "datetime": "2026-11-09T03:29:04Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -43833,7 +43263,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-09T03:29:04Z",
+        "datetime": "2026-11-22T19:50:59Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -44323,16 +43753,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T01:33:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-12T16:34:36Z",
         "scriptName": "ldc-shop"
       },
@@ -44353,22 +43773,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-16T00:42:21Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-19T09:29:54Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 60
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-16T00:42:21Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -44595,16 +44015,6 @@
       "dimensions": {
         "datetime": "2026-11-24T17:43:40Z",
         "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:59:27Z",
-        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -45253,6 +44663,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-30T00:29:49Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-18T20:15:32Z",
         "scriptName": "emby"
       },
@@ -45573,16 +44993,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T02:43:33Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-28T12:56:07Z",
         "scriptName": "subscription-manager"
       },
@@ -45893,8 +45303,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-13T19:41:28Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-22T00:00:25Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -45903,8 +45313,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-22T00:00:25Z",
-        "scriptName": "subscription-manager-new"
+        "datetime": "2026-11-13T19:41:28Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -46813,22 +46223,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T18:13:23Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 50
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-20T17:02:51Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-08T18:13:23Z",
+        "scriptName": "subscription-manager"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 50
       }
     },
     {
@@ -47343,22 +46753,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-09T17:40:04Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-09T17:12:55Z",
         "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-09T17:40:04Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -47423,22 +46833,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-01T21:45:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-23T01:48:58Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 40
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-01T21:45:33Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -47455,16 +46865,6 @@
       "dimensions": {
         "datetime": "2026-11-19T12:15:10Z",
         "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T04:13:56Z",
-        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -48343,16 +47743,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:39:42Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-02T16:40:48Z",
         "scriptName": "emby"
       },
@@ -48659,16 +48049,6 @@
       "sum": {
         "errors": 0,
         "requests": 30
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T02:18:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -49063,22 +48443,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-29T12:28:18Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-10T17:23:04Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-29T12:28:18Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -49813,16 +49193,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-30T23:50:25Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-02T15:32:38Z",
         "scriptName": "ldc-shop"
       },
@@ -50133,12 +49503,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-19T16:47:36Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-28T13:36:16Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
-        "requests": 50
+        "requests": 60
       }
     },
     {
@@ -50153,12 +49523,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T13:36:16Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-19T16:47:36Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
-        "requests": 60
+        "requests": 50
       }
     },
     {
@@ -50174,6 +49544,16 @@
     {
       "dimensions": {
         "datetime": "2026-11-09T05:31:04Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-30T03:00:36Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -50623,7 +50003,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T06:54:13Z",
+        "datetime": "2026-11-19T18:24:19Z",
         "scriptName": "emby"
       },
       "sum": {
@@ -50643,11 +50023,11 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T13:26:28Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-14T06:54:13Z",
+        "scriptName": "emby"
       },
       "sum": {
-        "errors": 10,
+        "errors": 0,
         "requests": 10
       }
     },
@@ -50673,8 +50053,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-19T18:24:19Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-03T02:00:33Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -50683,11 +50063,11 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-03T02:00:33Z",
-        "scriptName": "subscription-manager-new"
+        "datetime": "2026-11-14T13:26:28Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
-        "errors": 0,
+        "errors": 10,
         "requests": 10
       }
     },
@@ -50753,22 +50133,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T07:04:30Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-08T17:35:17Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 60
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-08T07:04:30Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -50873,16 +50253,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:06:19Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-11T08:13:15Z",
         "scriptName": "ldc-shop"
       },
@@ -50953,16 +50323,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T01:15:48Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 70
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-07T09:21:06Z",
         "scriptName": "emby"
       },
@@ -50979,6 +50339,16 @@
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-08T01:15:48Z",
+        "scriptName": "private-config"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 70
       }
     },
     {
@@ -51095,16 +50465,6 @@
       "dimensions": {
         "datetime": "2026-11-03T14:29:33Z",
         "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:23:29Z",
-        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -52043,8 +51403,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-09T06:37:04Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-11T03:45:17Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -52053,8 +51413,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T03:45:17Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-09T06:37:04Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -52113,7 +51473,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-04T09:08:08Z",
+        "datetime": "2026-11-08T05:54:37Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -52123,7 +51483,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T05:54:37Z",
+        "datetime": "2026-11-04T09:08:08Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -52783,7 +52143,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T10:03:36Z",
+        "datetime": "2026-11-12T14:40:36Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -52793,7 +52153,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T14:40:36Z",
+        "datetime": "2026-11-08T10:03:36Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -53233,16 +52593,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:48:38Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-10T18:02:04Z",
         "scriptName": "ldc-shop"
       },
@@ -53409,16 +52759,6 @@
       "sum": {
         "errors": 20,
         "requests": 20
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T02:02:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -53763,16 +53103,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T02:12:15Z",
-        "scriptName": "subscription-manager-new"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-05T02:28:08Z",
         "scriptName": "ldc-shop"
       },
@@ -53863,22 +53193,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-13T10:27:02Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-19T04:56:16Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 10,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-13T10:27:02Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -53993,16 +53323,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T01:50:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-06T05:35:58Z",
         "scriptName": "subscription-manager"
       },
@@ -54073,22 +53393,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-16T01:17:47Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 100
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-12T00:13:15Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-16T01:17:47Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 100
       }
     },
     {
@@ -54303,22 +53623,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T19:43:56Z",
-        "scriptName": "subscription-manager-new"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-07T11:21:17Z",
         "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
         "requests": 110
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-12T19:43:56Z",
+        "scriptName": "subscription-manager-new"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -54423,12 +53743,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-01T17:56:52Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-15T02:05:22Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
-        "requests": 10
+        "requests": 20
       }
     },
     {
@@ -54443,8 +53763,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T15:32:47Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-01T17:56:52Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -54453,18 +53773,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-15T02:05:22Z",
+        "datetime": "2026-11-02T15:32:47Z",
         "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:05:28Z",
-        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -54839,16 +54149,6 @@
       "sum": {
         "errors": 0,
         "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T02:12:18Z",
-        "scriptName": "subscription-manager-new"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 160
       }
     },
     {
@@ -56793,8 +56093,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T18:00:50Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-11T06:48:06Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -56803,8 +56103,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T06:48:06Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-11T18:00:50Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -56919,16 +56219,6 @@
       "sum": {
         "errors": 0,
         "requests": 80
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:05:54Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
       }
     },
     {
@@ -57143,8 +56433,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T12:12:51Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-17T05:08:12Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -57153,8 +56443,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-17T05:08:12Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-07T12:12:51Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -57245,16 +56535,6 @@
       "dimensions": {
         "datetime": "2026-11-26T15:35:14Z",
         "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:28:41Z",
-        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -57913,8 +57193,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T20:25:15Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-13T10:27:29Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -57923,8 +57203,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-13T10:27:29Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-11T20:25:15Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -58183,22 +57463,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T16:17:14Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-06T16:53:21Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-07T16:17:14Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -59063,16 +58343,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T01:20:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-02T11:47:29Z",
         "scriptName": "ldc-shop"
       },
@@ -59283,7 +58553,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T14:21:33Z",
+        "datetime": "2026-11-06T21:19:14Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -59293,7 +58563,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T21:19:14Z",
+        "datetime": "2026-11-02T14:21:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -59563,22 +58833,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T20:39:54Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-10-31T23:25:17Z",
         "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-28T20:39:54Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -60233,16 +59503,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-30T23:56:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-13T00:12:36Z",
         "scriptName": "ldc-shop"
       },
@@ -60293,16 +59553,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-15T15:21:51Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-11T07:04:48Z",
         "scriptName": "ldc-shop"
       },
@@ -60313,8 +59563,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-24T12:35:58Z",
-        "scriptName": "subscription-manager-new"
+        "datetime": "2026-11-15T15:21:51Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -60325,6 +59575,16 @@
       "dimensions": {
         "datetime": "2026-11-16T18:51:30Z",
         "scriptName": "subscription-manager"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-24T12:35:58Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -61063,8 +60323,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T15:59:46Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-14T10:34:37Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -61073,8 +60333,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T10:34:37Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-12T15:59:46Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -61723,16 +60983,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-05T10:49:08Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-19T00:20:34Z",
         "scriptName": "private-config"
       },
@@ -61743,7 +60993,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-10T21:41:04Z",
+        "datetime": "2026-11-05T10:49:08Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -61754,6 +61004,16 @@
     {
       "dimensions": {
         "datetime": "2026-11-10T09:09:04Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-10T21:41:04Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -61853,7 +61113,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T09:49:16Z",
+        "datetime": "2026-11-07T10:50:14Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -61863,7 +61123,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T10:50:14Z",
+        "datetime": "2026-11-06T09:49:16Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -61999,16 +61259,6 @@
       "sum": {
         "errors": 20,
         "requests": 20
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:41:21Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -62643,16 +61893,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-20T17:11:51Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-03T14:33:33Z",
         "scriptName": "ldc-shop"
       },
@@ -62669,6 +61909,16 @@
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-20T17:11:51Z",
+        "scriptName": "private-config"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -62943,22 +62193,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-23T07:19:57Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 200
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-05T00:39:01Z",
         "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-23T07:19:57Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 200
       }
     },
     {
@@ -63034,16 +62284,6 @@
     {
       "dimensions": {
         "datetime": "2026-11-27T22:54:20Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:35:45Z",
         "scriptName": "emby"
       },
       "sum": {
@@ -63513,16 +62753,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:59:21Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-07T11:58:57Z",
         "scriptName": "ldc-shop"
       },
@@ -63533,8 +62763,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T05:43:58Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-11T11:51:27Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -63543,8 +62773,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T11:51:27Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-28T05:43:58Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -63763,22 +62993,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T16:04:47Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 60
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-09T09:17:04Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-12T16:04:47Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 60
       }
     },
     {
@@ -63829,26 +63059,6 @@
       "sum": {
         "errors": 0,
         "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:23:52Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-30T23:50:38Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 50
       }
     },
     {
@@ -64093,22 +63303,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-19T04:58:50Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 40
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-04T18:34:08Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-19T04:58:50Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 40
       }
     },
     {
@@ -64123,7 +63333,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-09T17:13:08Z",
+        "datetime": "2026-11-17T05:21:16Z",
         "scriptName": "private-config"
       },
       "sum": {
@@ -64133,7 +63343,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-17T05:21:16Z",
+        "datetime": "2026-11-09T17:13:08Z",
         "scriptName": "private-config"
       },
       "sum": {
@@ -64219,6 +63429,16 @@
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-30T01:47:20Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 40
       }
     },
     {
@@ -64535,16 +63755,6 @@
       "dimensions": {
         "datetime": "2026-11-12T14:41:53Z",
         "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:05:48Z",
-        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -65233,16 +64443,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-16T09:06:26Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-04T07:27:30Z",
         "scriptName": "emby"
       },
@@ -65255,6 +64455,16 @@
       "dimensions": {
         "datetime": "2026-11-09T01:53:04Z",
         "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-16T09:06:26Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -65303,21 +64513,21 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-19T12:49:12Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-02T04:28:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 10,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-19T12:49:12Z",
+        "scriptName": "subscription-manager"
+      },
+      "sum": {
+        "errors": 0,
         "requests": 10
       }
     },
@@ -65349,16 +64559,6 @@
       "sum": {
         "errors": 0,
         "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:42:20Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 50
       }
     },
     {
@@ -65653,16 +64853,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:16:16Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-04T08:59:03Z",
         "scriptName": "private-config"
       },
@@ -65763,22 +64953,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-26T12:07:03Z",
-        "scriptName": "subscription-manager-new"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-20T17:03:11Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-26T12:07:03Z",
+        "scriptName": "subscription-manager-new"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -65873,8 +65063,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T17:48:04Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-09T21:57:10Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -65883,8 +65073,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-09T21:57:10Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-12T17:48:04Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -66233,22 +65423,22 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-12T19:43:44Z",
+        "scriptName": "subscription-manager-new"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 40
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-10T21:42:14Z",
         "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
         "requests": 20
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-14T13:33:45Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -66273,12 +65463,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T19:43:44Z",
-        "scriptName": "subscription-manager-new"
+        "datetime": "2026-11-14T13:33:45Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
-        "requests": 40
+        "requests": 10
       }
     },
     {
@@ -66573,8 +65763,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T16:07:48Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-03T17:47:33Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -66583,8 +65773,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-03T17:47:33Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-10-31T16:07:48Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -66625,16 +65815,6 @@
       "dimensions": {
         "datetime": "2026-11-23T21:03:39Z",
         "scriptName": "subscription-manager-new"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:05:45Z",
-        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -66943,22 +66123,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-25T19:05:20Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 110
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-10T21:24:04Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-25T19:05:20Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 110
       }
     },
     {
@@ -67443,6 +66623,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-30T03:00:34Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-14T06:54:15Z",
         "scriptName": "emby"
       },
@@ -67493,8 +66683,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T15:59:04Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-16T13:37:33Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -67503,12 +66693,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-15T13:44:17Z",
+        "datetime": "2026-11-08T15:59:04Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
-        "requests": 30
+        "requests": 10
       }
     },
     {
@@ -67523,12 +66713,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-16T13:37:33Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-15T13:44:17Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
-        "requests": 10
+        "requests": 30
       }
     },
     {
@@ -67804,6 +66994,16 @@
     {
       "dimensions": {
         "datetime": "2026-11-07T12:12:57Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-30T00:00:16Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -68403,7 +67603,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-09T06:28:04Z",
+        "datetime": "2026-11-02T08:51:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -68413,7 +67613,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T08:51:33Z",
+        "datetime": "2026-11-09T06:28:04Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -68753,22 +67953,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-03T06:35:31Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 60
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-27T11:00:27Z",
         "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-03T06:35:31Z",
+        "scriptName": "subscription-manager"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 60
       }
     },
     {
@@ -68919,16 +68119,6 @@
       "sum": {
         "errors": 0,
         "requests": 20
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:16:52Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -69533,22 +68723,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T23:28:14Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-15T00:39:52Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 70
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-07T23:28:14Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -70013,6 +69203,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-30T01:47:23Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 70
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-08T05:30:14Z",
         "scriptName": "ldc-shop"
       },
@@ -70163,18 +69363,18 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T02:00:07Z",
+        "datetime": "2026-10-31T16:25:24Z",
         "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
-        "requests": 40
+        "requests": 10
       }
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T16:25:24Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-29T23:09:07Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -70743,16 +69943,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:48:39Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 60
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-26T21:59:21Z",
         "scriptName": "emby"
       },
@@ -71023,12 +70213,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:59:34Z",
+        "datetime": "2026-11-30T01:47:24Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
-        "requests": 10
+        "requests": 110
       }
     },
     {
@@ -71315,16 +70505,6 @@
       "dimensions": {
         "datetime": "2026-11-03T14:36:12Z",
         "scriptName": "subscription-manager-new"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:42:10Z",
-        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -71743,16 +70923,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:40:10Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 40
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-12T07:06:11Z",
         "scriptName": "ldc-shop"
       },
@@ -71809,16 +70979,6 @@
       "sum": {
         "errors": 0,
         "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:40:13Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 40
       }
     },
     {
@@ -72173,22 +71333,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T04:43:23Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-10-31T14:37:23Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-06T04:43:23Z",
+        "scriptName": "subscription-manager"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -72243,22 +71403,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-17T03:26:44Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-16T11:00:21Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-17T03:26:44Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -72403,16 +71563,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T04:06:16Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-08T01:16:07Z",
         "scriptName": "private-config"
       },
@@ -72495,16 +71645,6 @@
       "dimensions": {
         "datetime": "2026-11-04T00:53:19Z",
         "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:05:34Z",
-        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -72733,16 +71873,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T04:13:58Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 90
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-26T14:13:36Z",
         "scriptName": "subscription-manager"
       },
@@ -72943,22 +72073,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-25T14:14:20Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 50
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-19T00:20:28Z",
         "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-25T14:14:20Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 50
       }
     },
     {
@@ -73243,6 +72373,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-29T23:45:16Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-09T12:05:04Z",
         "scriptName": "ldc-shop"
       },
@@ -73303,7 +72443,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T12:12:49Z",
+        "datetime": "2026-11-20T11:36:45Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -73313,7 +72453,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-20T11:36:45Z",
+        "datetime": "2026-11-07T12:12:49Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -73379,16 +72519,6 @@
       "sum": {
         "errors": 0,
         "requests": 30
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:45:01Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -73853,16 +72983,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:05:53Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-20T12:00:44Z",
         "scriptName": "subscription-manager"
       },
@@ -73903,8 +73023,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T08:17:31Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-16T09:59:57Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -73913,8 +73033,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-16T09:59:57Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-14T08:17:31Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -74983,16 +74103,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:42:13Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-18T05:07:38Z",
         "scriptName": "private-config"
       },
@@ -75003,8 +74113,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-27T20:45:16Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-07T09:21:02Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -75013,8 +74123,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T09:21:02Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-27T20:45:16Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -75243,16 +74353,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:48:28Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-23T02:21:44Z",
         "scriptName": "private-config"
       },
@@ -75389,16 +74489,6 @@
       "sum": {
         "errors": 0,
         "requests": 90
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:57:28Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -75573,16 +74663,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T01:06:03Z",
-        "scriptName": "subscription-manager-new"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-11T06:48:22Z",
         "scriptName": "private-config"
       },
@@ -75633,22 +74713,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T20:30:15Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-04T23:46:26Z",
         "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
         "requests": 180
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-11T20:30:15Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -75753,16 +74833,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T21:33:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-06T08:57:49Z",
         "scriptName": "subscription-manager"
       },
@@ -75774,6 +74844,16 @@
     {
       "dimensions": {
         "datetime": "2026-11-11T22:59:15Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-10-31T21:33:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -76583,22 +75663,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-26T17:25:45Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 60
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-25T05:44:37Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-26T17:25:45Z",
+        "scriptName": "subscription-manager"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 60
       }
     },
     {
@@ -77223,8 +76303,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T06:04:31Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-07T23:02:14Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -77233,8 +76313,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T23:02:14Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-06T06:04:31Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -77723,16 +76803,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-12T11:50:55Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-13T23:20:28Z",
         "scriptName": "ldc-shop"
       },
@@ -77743,8 +76813,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:48:29Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-12T11:50:55Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -78123,22 +77193,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T08:26:15Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-02T00:25:49Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 90
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-11T08:26:15Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -78163,22 +77233,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T01:16:04Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 50
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-09T07:31:53Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-08T01:16:04Z",
+        "scriptName": "private-config"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 50
       }
     },
     {
@@ -78713,8 +77783,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-23T23:32:16Z",
-        "scriptName": "subscription-manager-new"
+        "datetime": "2026-11-04T07:26:43Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -78723,8 +77793,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-04T07:26:43Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-23T23:32:16Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -78953,22 +78023,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-05T07:49:30Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-09T23:38:04Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-05T07:49:30Z",
+        "scriptName": "subscription-manager"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -79183,22 +78253,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-23T09:23:59Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-09T17:12:08Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-23T09:23:59Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -79893,8 +78963,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-05T18:09:08Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-21T20:19:58Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -79903,8 +78973,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-21T20:19:58Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-05T18:09:08Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -79943,16 +79013,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T01:13:07Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-02T16:40:53Z",
         "scriptName": "emby"
       },
@@ -79963,7 +79023,17 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-10T21:41:37Z",
+        "datetime": "2026-11-08T01:13:07Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-28T11:13:41Z",
         "scriptName": "subscription-manager-new"
       },
       "sum": {
@@ -79973,7 +79043,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T11:13:41Z",
+        "datetime": "2026-11-10T21:41:37Z",
         "scriptName": "subscription-manager-new"
       },
       "sum": {
@@ -80393,8 +79463,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-11T11:08:15Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-16T12:19:11Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -80403,8 +79473,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-16T12:19:11Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-11T11:08:15Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -81823,8 +80893,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-09T00:11:14Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-08T17:10:18Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -81833,8 +80903,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T17:10:18Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-09T00:11:14Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -82243,16 +81313,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T04:13:57Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 90
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-25T19:49:54Z",
         "scriptName": "emby"
       },
@@ -82335,16 +81395,6 @@
       "dimensions": {
         "datetime": "2026-11-16T07:59:21Z",
         "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:42:22Z",
-        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -82563,22 +81613,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T01:33:09Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-07T12:43:23Z",
         "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
         "requests": 50
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-07T01:33:09Z",
+        "scriptName": "private-config"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -83263,22 +82313,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-13T16:40:25Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 80
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-05T00:25:50Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 40
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-13T16:40:25Z",
+        "scriptName": "subscription-manager"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 80
       }
     },
     {
@@ -83543,17 +82593,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-05T08:48:41Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-23T08:07:15Z",
+        "datetime": "2026-11-07T11:16:14Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -83573,8 +82613,18 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T11:16:14Z",
+        "datetime": "2026-11-23T08:07:15Z",
         "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-05T08:48:41Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -83993,22 +83043,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-05T04:05:56Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-13T13:52:05Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-05T04:05:56Z",
+        "scriptName": "subscription-manager"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -84513,16 +83563,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:59:26Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-04T17:00:09Z",
         "scriptName": "subscription-manager"
       },
@@ -84883,7 +83923,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-10T05:22:04Z",
+        "datetime": "2026-11-07T00:45:14Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -84893,7 +83933,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T00:45:14Z",
+        "datetime": "2026-11-10T05:22:04Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -85113,22 +84153,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T23:41:14Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-25T22:19:52Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-07T23:41:14Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -85353,16 +84393,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:23:49Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-01T07:14:33Z",
         "scriptName": "ldc-shop"
       },
@@ -85403,8 +84433,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T15:15:14Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-01T07:00:27Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -85413,8 +84443,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-01T07:00:27Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-06T15:15:14Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -85493,22 +84523,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-19T07:07:27Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-08T21:06:01Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-19T07:07:27Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -85633,16 +84663,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:06:01Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-05T11:33:03Z",
         "scriptName": "subscription-manager"
       },
@@ -85753,22 +84773,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-17T16:53:03Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 60
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-13T10:32:06Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 40
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-17T16:53:03Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 60
       }
     },
     {
@@ -85823,22 +84843,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-20T17:02:49Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-04T09:43:08Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-20T17:02:49Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -86613,8 +85633,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:39:43Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-07T08:01:55Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -86623,7 +85643,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-07T08:01:55Z",
+        "datetime": "2026-11-08T14:00:14Z",
         "scriptName": "subscription-manager-new"
       },
       "sum": {
@@ -86635,16 +85655,6 @@
       "dimensions": {
         "datetime": "2026-11-17T05:21:38Z",
         "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-08T14:00:14Z",
-        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -86714,16 +85724,6 @@
     {
       "dimensions": {
         "datetime": "2026-11-05T09:17:08Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T04:02:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -86833,16 +85833,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T09:15:28Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 10,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-22T16:33:48Z",
         "scriptName": "emby"
       },
@@ -86853,12 +85843,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-25T08:15:15Z",
-        "scriptName": "subscription-manager-new"
+        "datetime": "2026-11-18T09:35:12Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
-        "requests": 20
+        "requests": 10
       }
     },
     {
@@ -86873,12 +85863,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-18T09:35:12Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-14T09:15:28Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 10,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-25T08:15:15Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
-        "requests": 10
+        "requests": 20
       }
     },
     {
@@ -86945,16 +85945,6 @@
       "dimensions": {
         "datetime": "2026-11-11T05:28:15Z",
         "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:42:21Z",
-        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -87743,8 +86733,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-24T10:33:54Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-05T21:56:08Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -87753,8 +86743,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-05T21:56:08Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-24T10:33:54Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -87799,16 +86789,6 @@
       "sum": {
         "errors": 0,
         "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:28:43Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 90
       }
     },
     {
@@ -87923,8 +86903,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-01T10:13:03Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-25T14:14:25Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -87933,8 +86913,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-25T14:14:25Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-01T10:13:03Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -88103,8 +87083,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T11:57:09Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-29T12:47:07Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -88113,8 +87093,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-29T12:47:07Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-08T11:57:09Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -88223,16 +87203,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:57:37Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-12T21:01:36Z",
         "scriptName": "ldc-shop"
       },
@@ -88313,22 +87283,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-21T16:52:46Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 40
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-10T09:18:40Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-21T16:52:46Z",
+        "scriptName": "private-config"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 40
       }
     },
     {
@@ -88533,8 +87503,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-14T10:22:43Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-10-31T15:32:13Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -88543,8 +87513,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T15:32:13Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-14T10:22:43Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -89253,7 +88223,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-01T17:10:33Z",
+        "datetime": "2026-11-04T16:43:08Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -89263,7 +88233,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-04T16:43:08Z",
+        "datetime": "2026-11-01T17:10:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -89453,22 +88423,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-19T18:53:42Z",
-        "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-05T23:04:22Z",
         "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-19T18:53:42Z",
+        "scriptName": "subscription-manager"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -89683,27 +88653,17 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:58:28Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:59:22Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-16T11:36:21Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-13T01:38:36Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -89715,16 +88675,6 @@
       "dimensions": {
         "datetime": "2026-11-01T06:59:59Z",
         "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-13T01:38:36Z",
-        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -89843,6 +88793,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-29T23:38:46Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 40
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-06T10:44:14Z",
         "scriptName": "ldc-shop"
       },
@@ -89933,7 +88893,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-16T08:44:21Z",
+        "datetime": "2026-11-08T06:18:14Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -89973,7 +88933,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-08T06:18:14Z",
+        "datetime": "2026-11-16T08:44:21Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -90049,16 +89009,6 @@
       "sum": {
         "errors": 0,
         "requests": 40
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:06:18Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
       }
     },
     {
@@ -90253,7 +89203,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T20:07:33Z",
+        "datetime": "2026-10-31T15:31:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -90263,7 +89213,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T15:31:33Z",
+        "datetime": "2026-11-02T20:07:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -90453,6 +89403,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-11-22T13:07:16Z",
+        "scriptName": "ldc-shop"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-19T21:51:47Z",
         "scriptName": "ldc-shop"
       },
@@ -90463,7 +89423,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-22T13:07:16Z",
+        "datetime": "2026-11-02T02:21:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
@@ -90475,16 +89435,6 @@
       "dimensions": {
         "datetime": "2026-11-19T18:16:26Z",
         "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-02T02:21:33Z",
-        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -92163,8 +91113,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-06T16:52:12Z",
-        "scriptName": "private-config"
+        "datetime": "2026-11-26T04:57:58Z",
+        "scriptName": "rose-panel-squarelan"
       },
       "sum": {
         "errors": 0,
@@ -92173,8 +91123,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-26T04:57:58Z",
-        "scriptName": "rose-panel-squarelan"
+        "datetime": "2026-11-06T16:52:12Z",
+        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -92343,16 +91293,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:06:00Z",
-        "scriptName": "private-config"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-09T17:11:15Z",
         "scriptName": "subscription-manager"
       },
@@ -92485,16 +91425,6 @@
       "dimensions": {
         "datetime": "2026-11-22T23:07:05Z",
         "scriptName": "subscription-manager"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T03:06:07Z",
-        "scriptName": "private-config"
       },
       "sum": {
         "errors": 0,
@@ -92783,16 +91713,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:38:33Z",
-        "scriptName": "ldc-shop"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-13T04:20:23Z",
         "scriptName": "ldc-shop"
       },
@@ -92813,8 +91733,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-10T22:39:41Z",
-        "scriptName": "subscription-manager-new"
+        "datetime": "2026-11-23T02:46:39Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -92823,8 +91743,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-23T02:46:39Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-10T22:39:41Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -92863,22 +91783,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-23T01:47:43Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-13T05:37:31Z",
         "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-23T01:47:43Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -92953,8 +91873,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-09T14:36:04Z",
-        "scriptName": "ldc-shop"
+        "datetime": "2026-11-24T15:00:27Z",
+        "scriptName": "subscription-manager-new"
       },
       "sum": {
         "errors": 0,
@@ -92963,8 +91883,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-24T15:00:27Z",
-        "scriptName": "subscription-manager-new"
+        "datetime": "2026-11-09T14:36:04Z",
+        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -93193,16 +92113,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T00:59:04Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-09T06:27:46Z",
         "scriptName": "private-config"
       },
@@ -93253,8 +92163,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-19T14:33:06Z",
-        "scriptName": "subscription-manager"
+        "datetime": "2026-11-02T16:48:34Z",
+        "scriptName": "emby"
       },
       "sum": {
         "errors": 0,
@@ -93263,8 +92173,8 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-02T16:48:34Z",
-        "scriptName": "emby"
+        "datetime": "2026-11-19T14:33:06Z",
+        "scriptName": "subscription-manager"
       },
       "sum": {
         "errors": 0,
@@ -93683,16 +92593,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-10-31T03:48:34Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-14T18:49:53Z",
         "scriptName": "emby"
       },
@@ -93935,16 +92835,6 @@
       "dimensions": {
         "datetime": "2026-11-05T13:22:54Z",
         "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-10-31T00:00:33Z",
-        "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 0,
@@ -94963,22 +93853,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-20T12:58:05Z",
-        "scriptName": "emby"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-12T18:28:33Z",
         "scriptName": "ldc-shop"
       },
       "sum": {
         "errors": 10,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-20T12:58:05Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -95049,6 +93939,16 @@
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-30T01:47:25Z",
+        "scriptName": "emby"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 90
       }
     },
     {
