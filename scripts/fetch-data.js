@@ -1,13 +1,17 @@
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 
 const ACCOUNT_ID = process.env.CF_ACCOUNT_ID;
 const API_TOKEN = process.env.CF_API_TOKEN;
 const ZONE_ID = process.env.CF_ZONE_ID;
+const DASHBOARD_USERNAME = (process.env.DASHBOARD_USERNAME || 'admin').trim();
+const DASHBOARD_PASSWORD = (process.env.DASHBOARD_PASSWORD || '').trim();
 const ENDPOINT = 'https://api.cloudflare.com/client/v4/graphql';
 
 // 数据文件路径
 const DATA_PATH = path.join(__dirname, '../public/data.json');
+const PBKDF2_ITERATIONS = 210000;
 
 const WORKER_QUERY = `
   query WorkerStats($accountTag: String!, $dateFrom: Time!, $dateTo: Time!) {
@@ -84,6 +88,84 @@ const WORKER_AND_ZONE_QUERY = `
   }
 `;
 
+/**
+ * 将所有 Worker 真实名称替换为匿名 ID (w1, w2, ...)，确保公开 data.json 绝不泄露真实名称。
+ * 按 30 天总请求数降序分配编号，保证公开视图稳定可读。
+ */
+function anonymizeWorkerRecords(records) {
+  const totals = new Map();
+  for (const item of records) {
+    const rawName = item?.dimensions?.scriptName || '(unknown)';
+    const req = Number(item?.sum?.requests) || 0;
+    totals.set(rawName, (totals.get(rawName) || 0) + req);
+  }
+
+  const sortedNames = Array.from(totals.entries())
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([name]) => name);
+
+  const nameToId = new Map();
+  const idToName = {};
+  sortedNames.forEach((name, idx) => {
+    const id = `w${idx + 1}`;
+    nameToId.set(name, id);
+    idToName[id] = name;
+  });
+
+  const sanitizedData = records.map((item) => {
+    const rawName = item?.dimensions?.scriptName || '(unknown)';
+    return {
+      dimensions: {
+        datetime: item?.dimensions?.datetime,
+        workerId: nameToId.get(rawName) || 'w0',
+      },
+      sum: {
+        requests: Number(item?.sum?.requests) || 0,
+        errors: Number(item?.sum?.errors) || 0,
+      },
+    };
+  });
+
+  return { sanitizedData, idToName, workerCount: sortedNames.length };
+}
+
+/**
+ * 使用 PBKDF2-SHA256 + AES-256-GCM 加密 Worker 名称映射表。
+ * 浏览器端通过 Web Crypto API 本地解密，密文与 16 字节 AuthTag 拼接输出，与 Web Crypto AES-GCM 完全兼容。
+ */
+function encryptWorkerNames(idToName, username, password) {
+  if (!password) {
+    return { enabled: false };
+  }
+
+  const salt = crypto.randomBytes(16);
+  const iv = crypto.randomBytes(12);
+  const material = JSON.stringify([username, password]);
+  const key = crypto.pbkdf2Sync(material, salt, PBKDF2_ITERATIONS, 32, 'sha256');
+
+  const payload = JSON.stringify({
+    v: 1,
+    u: username,
+    names: idToName,
+  });
+
+  const cipher = crypto.createCipheriv('aes-256-gcm', key, iv);
+  const encrypted = Buffer.concat([cipher.update(payload, 'utf8'), cipher.final()]);
+  const authTag = cipher.getAuthTag();
+  const combined = Buffer.concat([encrypted, authTag]);
+
+  return {
+    enabled: true,
+    v: 1,
+    alg: 'AES-256-GCM',
+    kdf: 'PBKDF2-SHA256',
+    iter: PBKDF2_ITERATIONS,
+    salt: salt.toString('base64'),
+    iv: iv.toString('base64'),
+    ct: combined.toString('base64'),
+  };
+}
+
 async function fetchData() {
   if (!ACCOUNT_ID || !API_TOKEN) {
     console.error('❌ 错误: 环境变量丢失。请检查 CF_ACCOUNT_ID 和 CF_API_TOKEN。');
@@ -94,9 +176,7 @@ async function fetchData() {
   // 1. 准备查询时间范围
   const now = Date.now();
   const dateTo = new Date(now).toISOString();
-  // Worker 请求数：按小时聚合可稳定覆盖完整 30 天
   const dateFromWorker = new Date(now - 30 * 24 * 60 * 60 * 1000).toISOString();
-  // 流量数据：免费版 API 仅允许查最近 3 天，采用增量合并保存
   const dateFromTraffic = new Date(now - 3 * 24 * 60 * 60 * 1000).toISOString();
 
   // 2. 使用 GraphQL variables 参数化构建请求体
@@ -157,10 +237,19 @@ async function fetchData() {
       return;
     }
 
-    // 3. 获取并整理新数据
-    const newWorkerData = accounts[0].workersInvocationsAdaptive || [];
-    if (newWorkerData.length >= 10000) {
+    // 3. 获取并脱敏整理新数据
+    const rawWorkerData = accounts[0].workersInvocationsAdaptive || [];
+    if (rawWorkerData.length >= 10000) {
       console.warn('⚠️ Worker 记录数达到 10000 上限，可能存在截断！');
+    }
+
+    const { sanitizedData, idToName, workerCount } = anonymizeWorkerRecords(rawWorkerData);
+    const authPayload = encryptWorkerNames(idToName, DASHBOARD_USERNAME, DASHBOARD_PASSWORD);
+
+    if (authPayload.enabled) {
+      console.log(`🔐 已使用 AES-256-GCM 加密 ${workerCount} 个 Worker 真实名称（公开数据仅保留匿名编号）`);
+    } else {
+      console.log(`🛡️ 未配置 DASHBOARD_PASSWORD，公开数据已脱敏隐藏 ${workerCount} 个 Worker 真实名称`);
     }
 
     let newTrafficData = [];
@@ -200,11 +289,13 @@ async function fetchData() {
       .filter((item) => Date.parse(item.dimensions.datetime) > cutoffMs)
       .sort((a, b) => Date.parse(a.dimensions.datetime) - Date.parse(b.dimensions.datetime));
 
-    // 5. 紧凑 JSON 写入，减少带宽与仓库体积
+    // 5. 紧凑 JSON 写入
     const output = {
       updatedAt: new Date().toISOString(),
       granularity: 'hour',
-      data: newWorkerData,
+      workerCount,
+      auth: authPayload,
+      data: sanitizedData,
       traffic: mergedTraffic,
     };
 
@@ -216,7 +307,7 @@ async function fetchData() {
 
     const sizeKB = (Buffer.byteLength(serialized, 'utf8') / 1024).toFixed(1);
     console.log(
-      `✅ 数据已保存 (${sizeKB} KB)！Worker 小时记录: ${newWorkerData.length} 条 | 流量记录: ${mergedTraffic.length} 条`
+      `✅ 数据已保存 (${sizeKB} KB)！Worker 小时记录: ${sanitizedData.length} 条 | 流量记录: ${mergedTraffic.length} 条`
     );
   } catch (error) {
     console.error('❌ 请求异常:', error.message);
@@ -224,4 +315,8 @@ async function fetchData() {
   }
 }
 
-fetchData();
+if (require.main === module) {
+  fetchData();
+}
+
+module.exports = { anonymizeWorkerRecords, encryptWorkerNames };

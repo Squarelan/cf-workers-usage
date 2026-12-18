@@ -1,19 +1,19 @@
 # Cloudflare Worker Monitor
 
-📊 一个轻量、现代化的 Cloudflare Worker 用量监控面板。支持按小时聚合请求数、分 Worker 用量明细、可选 Zone 流量统计，由 GitHub Actions 自动驱动并部署至 GitHub Pages。
+📊 一个采用 **DStatus 统一毛玻璃视觉风格** 的 Cloudflare Worker 用量监控面板。支持按小时聚合请求数、Worker 真实名称加密脱敏保护、可选 Zone 流量统计，由 GitHub Actions 自动驱动并零成本部署至 GitHub Pages。
 
 ![License](https://img.shields.io/github/license/Squarelan/cf-workers-usage)
 ![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/Squarelan/cf-workers-usage/update-stats.yml?label=Update%20Stats)
 
 ## ✨ 核心特性
 
+- 🔐 **Worker 名称加密脱敏保护** — 构建时自动将公开 `data.json` 中的 Worker 名称替换为匿名编号（`Worker #1` / `Worker #2`），并使用 `PBKDF2-SHA256 + AES-256-GCM` 加密真实名称映射表；访客无法看到真实服务名，管理员登录后在浏览器本地解密查看。
+- 🧊 **DStatus 毛玻璃视觉体系** — 1:1 统一顶栏/底栏玻璃态、5 套预设配色（Vercel 纯黑 / 石墨深灰 / 经典蓝黑 / 暖黑 / 冷黑）、自定义背景壁纸（亮度/模糊调节）、移动端抽屉菜单。
 - 📈 **按小时精准聚合** — 使用 Cloudflare GraphQL `datetimeHour` 维度与参数化变量查询，大幅压缩 `data.json` 体积并避免 `limit: 10000` 截断。
-- 🧩 **分 Worker 明细与筛选** — 零额外 API 成本，支持按单个 Worker 筛选曲线与统计卡片，并提供占比/错误率排行榜。
 - 📊 **准确的时间桶与补零** — `24h` 严格按本地时区连续 24 小时补零（无跨年排序 Bug），`7d`/`30d` 严格按连续 UTC 日补零，准确区分每小时均/日均请求。
-- 📡 **可选流量双轴展示** — 配置 `CF_ZONE_ID` 后自动展示 Zone 流量与双 Y 轴图表，并增量保留 35 天历史流量；未配置时自动隐藏空白流量轴，界面保持清爽。
+- 📡 **可选流量双轴展示** — 配置 `CF_ZONE_ID` 后自动展示 Zone 流量与双 Y 轴图表，并增量保留 35 天历史流量；未配置时自动隐藏空白流量轴。
 - 🌍 **中/英双语持久化** — 自动识别浏览器语言并记住手动切换偏好。
-- 🌓 **防闪烁主题切换** — 默认跟随系统深浅色，手动覆盖与系统一致时自动回归系统跟随。
-- ⚡ **零第三方运行依赖 & 瘦身部署** — 后端直接使用 Node.js 22 原生 `fetch`，工作流使用 `force_orphan: true` 防止 `gh-pages` 提交历史膨胀。
+- ⚡ **零第三方运行依赖 & 瘦身部署** — 后端使用 Node.js 22 原生 `fetch` 与 `crypto`，工作流启用 `force_orphan: true` 防止 `gh-pages` 提交历史膨胀。
 
 ## 🖼️ 在线预览
 
@@ -41,6 +41,8 @@
 |-------------|------|------|
 | `CF_ACCOUNT_ID` | ✅ | Cloudflare 账户 ID |
 | `CF_API_TOKEN` | ✅ | 只读 API Token |
+| `DASHBOARD_USERNAME` | 推荐 | 管理员登录账号（不填时默认 `admin`） |
+| `DASHBOARD_PASSWORD` | 推荐 | 管理员登录密码，用于 AES-256-GCM 加密 Worker 真实名称（未配置时公开页仍自动脱敏隐藏真实名称） |
 | `CF_ZONE_ID` | ❌ | 域名 Zone ID（未配置时自动隐藏流量卡片与右轴） |
 
 ### 4. 启用 GitHub Pages 并初始化
@@ -74,8 +76,8 @@ const DAILY_LIMIT = 100000;
 
 ## 📝 技术栈
 
-- **前端**：HTML + CSS + Vanilla JS + [ECharts 5.6](https://echarts.apache.org/)
-- **采集脚本**：Node.js 22 原生 `fetch`（零 npm 运行依赖）
+- **前端**：HTML + CSS + Vanilla JS + DStatus Theme Engine + [ECharts 5.6](https://echarts.apache.org/) + Web Crypto API
+- **采集与加密**：Node.js 22 原生 `fetch` + `crypto`（零 npm 运行依赖）
 - **CI/CD & 托管**：GitHub Actions + GitHub Pages
 
 ## 📜 许可证

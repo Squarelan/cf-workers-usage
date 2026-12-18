@@ -1,114 +1,196 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="zh-CN" data-glass="on">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <title>Cloudflare Worker 监控</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E" />
+  <meta name="theme-color" id="metaThemeColor" content="#000000" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0a0d'/%3E%3Cpath d='M35.5 13 18 35h13l-2.5 16L46 29H33l2.5-16Z' fill='%23f38020'/%3E%3C/svg%3E" />
   <script>
+    window.DATA = { skip_ui_sync: true };
     (function () {
+      var m = 'system', g = true;
       try {
-        var saved = localStorage.getItem('theme');
-        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-        var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
-        document.documentElement.setAttribute('data-theme', theme);
+        var v3 = JSON.parse(localStorage.getItem('cfw_ds_theme_v3') || localStorage.getItem('subhub_ds_theme_v3') || 'null');
+        if (v3 && typeof v3 === 'object') {
+          if (v3.mode) m = v3.mode;
+          if (typeof v3.glass === 'boolean') g = v3.glass;
+        } else {
+          var leg = localStorage.getItem('theme') || localStorage.getItem('subhub_theme');
+          if (leg === 'light' || leg === 'dark') m = leg;
+        }
       } catch (e) {}
+      var dark = m === 'dark' || (m === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.classList.toggle('dark', dark);
+      document.documentElement.setAttribute('data-glass', g ? 'on' : 'off');
+      var mc = document.getElementById('metaThemeColor');
+      if (mc) mc.content = dark ? '#000000' : '#f8f8f9';
     })();
   </script>
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=20261219a" />
+  <script defer src="./theme.js?v=20261219a"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js"></script>
-  <script defer src="./app.js"></script>
+  <script defer src="./app.js?v=20261219a"></script>
 </head>
 <body>
-  <div class="container">
-    <header class="header">
-      <div class="title-group">
-        <h1>
-          <span aria-hidden="true">⚡</span>
-          <span data-i18n="title">Cloudflare Worker 监控</span>
-        </h1>
-        <div class="meta-row">
-          <span class="last-update" id="lastUpdate" data-i18n="loading">数据加载中...</span>
-          <span class="badge-muted" id="trafficHint" hidden></span>
+  <nav class="ds-nav" data-scroll="fixed">
+    <div class="ds-nav-bg"></div>
+    <div class="ds-page-frame">
+      <div class="ds-nav-layout">
+        <a class="ds-brand" href="#overview" aria-label="Cloudflare Worker 监控">
+          <span class="ds-brand-logo" aria-hidden="true"></span>
+          <span class="ds-brand-text" data-i18n="title">Cloudflare Worker 监控</span>
+        </a>
+
+        <div class="ds-navigation-overflow">
+          <a class="ds-nav-link" href="#overview" aria-current="page">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+            <span data-i18n="nav_overview">概览</span>
+          </a>
+          <a class="ds-nav-link" href="#trends">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            <span data-i18n="nav_trends">趋势图表</span>
+          </a>
+          <a class="ds-nav-link" href="#workers">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+            <span data-i18n="nav_workers">Worker 分布</span>
+          </a>
+        </div>
+
+        <div class="ds-nav-actions">
+          <div id="dsThemeMenuSlot"></div>
+          <span class="ds-nav-sep hide-sm"></span>
+          <button type="button" class="ds-nav-link" id="langBtn" title="Switch Language / 切换语言">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            <span id="langLabel">EN</span>
+          </button>
+          <button type="button" class="ds-nav-link ds-nav-link--auth" id="authBtn" aria-label="登录">
+            <span id="authBtnIcon" style="display:inline-flex;align-items:center">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </span>
+            <span id="authBtnText" data-i18n="login_btn">登录</span>
+          </button>
         </div>
       </div>
+    </div>
+  </nav>
+  <div class="ds-nav-spacer" aria-hidden="true"></div>
 
-      <div class="header-actions">
-        <button type="button" class="icon-btn" id="langBtn" title="Switch Language / 切换语言">EN</button>
-        <button type="button" class="icon-btn" id="themeBtn" aria-label="Toggle Theme" title="Toggle Theme / 切换主题">🌙</button>
+  <main class="wrap" id="overview">
+    <div class="page-head">
+      <div class="page-sub">
+        <span class="mono" style="letter-spacing:.6px;font-weight:600">CLOUDFLARE WORKERS ANALYTICS</span>
+        <span class="hide-sm">·</span>
+        <span class="hide-sm" data-i18n="subtitle">小时级聚合 · 隐私脱敏保护 · 实时趋势监控</span>
       </div>
-    </header>
+      <div class="stats-strip num">
+        <span class="stat-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="lastUpdate" data-i18n="loading">数据加载中...</span>
+        </span>
+        <button type="button" class="stat-pill stat-pill--warn" id="authStatePill" style="cursor:pointer;font-family:inherit">
+          <span id="authStateText" data-i18n="state_masked">名称已脱敏</span>
+        </button>
+        <span class="stat-pill hidden" id="trafficHint"></span>
+      </div>
+    </div>
 
-    <div class="error-banner" id="errorBanner" role="alert" hidden></div>
+    <div class="error-banner hidden" id="errorBanner" role="alert"></div>
 
-    <section class="quota-card" aria-label="Daily Quota">
-      <div class="quota-header">
-        <span data-i18n="quota_title">今日免费额度 (UTC 账户总计)</span>
-        <span id="quotaPercent">--%</span>
+    <section class="glass-card quota-card" aria-label="Daily Quota">
+      <div class="quota-top">
+        <div class="sec-title">
+          <span class="sec-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+          </span>
+          <span data-i18n="quota_title">今日免费额度 (UTC 账户总计)</span>
+        </div>
+        <span class="quota-pct num" id="quotaPercent">--%</span>
       </div>
       <div class="progress-bg">
         <div class="progress-bar" id="quotaBar"></div>
       </div>
-      <div class="quota-text">
-        <span><span data-i18n="used">已使用</span>: <strong id="todayUsed">--</strong></span>
-        <span><span data-i18n="limit">每日限额</span>: <strong id="dailyLimitVal">100,000</strong></span>
+      <div class="quota-meta num">
+        <span><span data-i18n="used">已使用</span>：<strong id="todayUsed">--</strong></span>
+        <span><span data-i18n="limit">每日限额</span>：<strong id="dailyLimitVal">100,000</strong></span>
       </div>
     </section>
 
     <section class="toolbar">
-      <div class="controls" role="group" aria-label="Time Range">
-        <button type="button" class="btn active" data-range="24h" data-i18n="range_24h" disabled>24 小时</button>
-        <button type="button" class="btn" data-range="7d" data-i18n="range_7d" disabled>7 天</button>
-        <button type="button" class="btn" data-range="30d" data-i18n="range_30d" disabled>30 天</button>
+      <div class="seg-group" role="group" aria-label="Time Range">
+        <button type="button" class="seg-btn active" data-range="24h" data-i18n="range_24h" disabled>24 小时</button>
+        <button type="button" class="seg-btn" data-range="7d" data-i18n="range_7d" disabled>7 天</button>
+        <button type="button" class="seg-btn" data-range="30d" data-i18n="range_30d" disabled>30 天</button>
       </div>
 
-      <div class="worker-filter">
-        <label for="workerSelect" data-i18n="worker_filter_label">Worker 筛选</label>
-        <select id="workerSelect" class="select" disabled>
+      <div class="filter-group">
+        <label class="filter-label" for="workerSelect" data-i18n="worker_filter_label">Worker 筛选</label>
+        <select id="workerSelect" class="ds-select" disabled>
           <option value="all" data-i18n="all_workers">全部 Workers</option>
         </select>
       </div>
     </section>
 
-    <section class="grid" id="statsGrid">
-      <div class="stat-card">
-        <div class="stat-label" data-i18n="total_req">总请求数</div>
-        <div class="stat-value" id="totalReq">--</div>
-        <div class="stat-sub" id="reqScopeHint"></div>
+    <section class="kpi-grid" id="statsGrid">
+      <div class="glass-card kpi-card">
+        <div class="kpi-label" data-i18n="total_req">总请求数</div>
+        <div class="kpi-val num" id="totalReq">--</div>
+        <div class="kpi-sub" id="reqScopeHint"></div>
       </div>
 
-      <div class="stat-card" id="trafficCard">
-        <div class="stat-label" data-i18n="total_traffic">总流量消耗</div>
-        <div class="stat-value traffic-color" id="totalTraffic">--</div>
-        <div class="stat-sub" data-i18n="traffic_scope">Zone 级统计</div>
+      <div class="glass-card kpi-card" id="trafficCard">
+        <div class="kpi-label" data-i18n="total_traffic">总流量消耗</div>
+        <div class="kpi-val kpi-val--traffic num" id="totalTraffic">--</div>
+        <div class="kpi-sub" data-i18n="traffic_scope">Zone 级统计</div>
       </div>
 
-      <div class="stat-card">
-        <div class="stat-label" id="avgLabel" data-i18n="avg_hourly">每小时均请求</div>
-        <div class="stat-value" id="avgReq">--</div>
-        <div class="stat-sub" id="avgSub"></div>
+      <div class="glass-card kpi-card">
+        <div class="kpi-label" id="avgLabel" data-i18n="avg_hourly">每小时均请求</div>
+        <div class="kpi-val num" id="avgReq">--</div>
+        <div class="kpi-sub" id="avgSub"></div>
       </div>
 
-      <div class="stat-card">
-        <div class="stat-label" data-i18n="error_rate">错误率</div>
-        <div class="stat-value" id="errorRate">--%</div>
-        <div class="stat-sub" id="errorCountSub"></div>
+      <div class="glass-card kpi-card">
+        <div class="kpi-label" data-i18n="error_rate">错误率</div>
+        <div class="kpi-val num" id="errorRate">--%</div>
+        <div class="kpi-sub num" id="errorCountSub"></div>
       </div>
     </section>
 
-    <section class="panel-card chart-card">
-      <div class="panel-header">
-        <h2 id="chartTitle" data-i18n="chart_title">请求与流量趋势</h2>
-        <span class="panel-subtitle" id="chartSubtitle"></span>
+    <section class="glass-card" id="trends">
+      <div class="sec-head">
+        <h2 class="sec-title">
+          <span class="sec-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </span>
+          <span id="chartTitle" data-i18n="chart_title_req">请求趋势</span>
+        </h2>
+        <span class="sec-sub" id="chartSubtitle"></span>
       </div>
       <div id="chart" class="chart-container"></div>
     </section>
 
-    <section class="panel-card breakdown-card" id="breakdownSection" hidden>
-      <div class="panel-header">
-        <h2 data-i18n="worker_breakdown">各 Worker 用量分布</h2>
-        <button type="button" class="link-btn" id="clearWorkerBtn" hidden data-i18n="show_all_workers">查看全部</button>
+    <section class="glass-card hidden" id="workers">
+      <div class="sec-head">
+        <h2 class="sec-title">
+          <span class="sec-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+          </span>
+          <span data-i18n="worker_breakdown">各 Worker 用量分布</span>
+        </h2>
+        <div class="sec-actions">
+          <button type="button" class="ds-btn ds-btn--sm hidden" id="clearWorkerBtn" data-i18n="show_all_workers">查看全部</button>
+          <button type="button" class="ds-btn ds-btn--primary ds-btn--sm hidden" id="unlockNamesBtn" data-i18n="unlock_names_btn">登录查看真实名称</button>
+        </div>
       </div>
+
+      <div class="privacy-banner hidden" id="privacyBanner">
+        <span class="privacy-banner-text">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <span id="privacyBannerText"></span>
+        </span>
+      </div>
+
       <div class="table-wrap">
         <table class="worker-table">
           <thead>
@@ -124,6 +206,51 @@
         </table>
       </div>
     </section>
+  </main>
+
+  <footer class="ds-footer">
+    <div class="ds-footer-in">
+      <span>Cloudflare Worker Analytics · DStatus Theme</span>
+      <span id="footerPrivacy" data-i18n="footer_privacy">Worker 名称默认加密脱敏保护</span>
+    </div>
+  </footer>
+
+  <!-- DStatus Glass Login Modal -->
+  <div class="modal-backdrop" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="loginModalTitle">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <span data-i18n="login_title">管理员登录</span>
+        </h3>
+        <button type="button" class="modal-close" id="loginCloseBtn" aria-label="关闭">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <p class="modal-desc" data-i18n="login_desc">验证账号密码后将在本地解密并展示各 Worker 真实名称，凭据不会发送到任何第三方服务器。</p>
+
+      <form class="modal-form" id="loginForm">
+        <div class="field">
+          <label for="loginUser" data-i18n="login_user_label">账号</label>
+          <input type="text" id="loginUser" class="ds-input" autocomplete="username" required placeholder="admin" />
+        </div>
+        <div class="field">
+          <label for="loginPass" data-i18n="login_pass_label">密码</label>
+          <input type="password" id="loginPass" class="ds-input" autocomplete="current-password" required placeholder="••••••••" />
+        </div>
+        <label class="check-row">
+          <input type="checkbox" id="loginRemember" checked />
+          <span data-i18n="login_remember">在此浏览器记住解锁状态（不保存明文密码）</span>
+        </label>
+        <div class="modal-error hidden" id="loginError" role="alert"></div>
+        <div class="modal-actions">
+          <button type="button" class="ds-btn" id="loginCancelBtn" data-i18n="cancel">取消</button>
+          <button type="submit" class="ds-btn ds-btn--primary" id="loginSubmitBtn" data-i18n="login_submit">登录解锁</button>
+        </div>
+      </form>
+    </div>
   </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
