@@ -1,5 +1,5 @@
 (function () {
-  // Exact DStatus presets (from status.nicedev.de index.js Cr)
+  // Built-in theme presets
   const PRESETS = [
     { id: 'vercel-black',       label: 'Vercel 纯黑', brandColor: '#3b82f6', surfaceColor: '#ffffff', surfaceColorDark: '#0a0a0a' },
     { id: 'graphite-gray',      label: '石墨深灰',    brandColor: '#8b949e', surfaceColor: '#f4f4f5', surfaceColorDark: '#171717' },
@@ -8,7 +8,7 @@
     { id: 'cool-black',         label: '冷黑',        brandColor: '#06b6d4', surfaceColor: '#f3f8fb', surfaceColorDark: '#0b1820' },
   ];
 
-  // Exact DStatus glass & appearance defaults (from status.nicedev.de #ds-bootstrap)
+  // Glass & appearance defaults
   const DEFAULTS = {
     v: 3,
     mode: 'system',
@@ -24,10 +24,10 @@
     wallpaperBlur: 5,
   };
 
-  const LS_KEY = 'cfw_ds_theme_v3';
+  const LS_KEY = 'cfw_theme_v3';
   const mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 
-  // --- Exact DStatus color derivation math (cm / fi / Ua / Xd / em / gi / sa) ---
+  // --- Surface color derivation math ---
   function normHex(e) {
     const t = String(e || '').trim();
     if (!/^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/.test(t)) return '';
@@ -146,11 +146,11 @@
     let locRaw = null;
     try { locRaw = JSON.parse(localStorage.getItem(LS_KEY) || 'null'); } catch (e) {}
     if (!locRaw) {
-      try { locRaw = JSON.parse(localStorage.getItem('subhub_ds_theme_v3') || 'null'); } catch (e) {}
+      try { locRaw = JSON.parse(localStorage.getItem('cfw_ds_theme_v3') || 'null'); } catch (e) {}
     }
     if (!locRaw) {
       try {
-        const leg = localStorage.getItem('theme') || localStorage.getItem('subhub_theme');
+        const leg = localStorage.getItem('theme');
         if (leg === 'light' || leg === 'dark' || leg === 'auto') locRaw = { mode: leg === 'auto' ? 'system' : leg };
       } catch (e) {}
     }
@@ -199,7 +199,7 @@
     T._updated_at = Date.now();
     try {
       localStorage.setItem(LS_KEY, JSON.stringify(T));
-      localStorage.setItem('subhub_theme', T.mode === 'system' ? 'auto' : T.mode);
+      localStorage.setItem('theme', T.mode === 'system' ? 'auto' : T.mode);
     } catch (e) {}
   }
 
@@ -219,7 +219,7 @@
     }, 450);
   }
 
-  // Exact DStatus icons (clean 16px/14px Lucide-equivalent strokes matching DStatus)
+  // Clean 16px/14px icons
   const ICONS = {
     'theme-light': '<svg class="ds-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>',
     'theme-dark': '<svg class="ds-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>',
@@ -236,7 +236,7 @@
     const st = document.createElement('style');
     st.id = 'ds-theme-engine-css';
     st.textContent = `
-      /* Exact DStatus Glass & Theme Dropdown CSS (1:1 from status.nicedev.de index.css) */
+      /* Glass & Theme Dropdown CSS */
       :root {
         --ds-accent: #3b82f6;
         --ds-surface: #ffffff;
@@ -296,7 +296,7 @@
         --menu-active-fg-mix: 64%;
       }
 
-      /* Exact DStatus Glass ON overrides (0.18 light / 0.20 dark + blur 8px saturate 100%) */
+      /* Glass ON overrides (0.18 light / 0.20 dark + blur 8px saturate 100%) */
       :root[data-glass="on"]:not(.dark) {
         --overlay-surface-bg: rgba(var(--ds-surface-rgb), var(--glass-light-opacity));
         --navbar-bg: rgba(255, 255, 255, var(--glass-light-opacity));
@@ -307,7 +307,7 @@
         --navbar-bg: rgba(var(--ds-surface-dark-rgb), var(--glass-dark-opacity));
         --footer-bg: rgba(var(--ds-surface-dark-rgb), var(--glass-dark-opacity));
       }
-      /* Cards turn translucent glass ONLY when wallpaper is active, 1:1 with DStatus */
+      /* Cards turn translucent glass when wallpaper is active */
       :root[data-glass="on"]:not(.dark)[data-wallpaper] {
         --card-surface-bg: rgba(var(--ds-surface-rgb), var(--glass-light-opacity));
       }
@@ -425,7 +425,7 @@
       .ds-wp-range { width: 100%; height: 4px; margin: 2px 0; accent-color: var(--accent-color); cursor: pointer; }
 
 
-      /* Exact DStatus Theme Trigger & Dropdown Menu (.ds-menu) */
+      /* Theme Trigger & Dropdown Menu (.ds-menu) */
       .ds-theme-wrap { position: relative; display: inline-flex; align-items: center; }
       .ds-nav-link--theme {
         color: color-mix(in srgb, var(--accent-color) 54%, var(--secondary-text-color)) !important;
@@ -602,7 +602,7 @@
         background-color: var(--hover-bg-color);
       }
     
-      /* Exact DStatus Mobile/Tablet Top-Right Collapsible Menu (.ds-nav-compact + .ds-nav-sheet) */
+      /* Mobile/Tablet Top-Right Collapsible Menu (.ds-nav-compact + .ds-nav-sheet) */
       .ds-nav-compact {
         display: none;
         align-items: center; justify-content: center;
@@ -1053,7 +1053,7 @@
     slot.dataset.mounted = '1';
     slot.className = 'ds-theme-wrap';
 
-    // Hover grace close (exact DStatus 300ms mouseleave behavior)
+    // Hover grace close (300ms mouseleave behavior)
     slot.addEventListener('mouseenter', () => { window.clearTimeout(leaveTimer); });
     slot.addEventListener('mouseleave', () => {
       if (menuOpen) {
@@ -1097,7 +1097,7 @@
 
   // Public API for settings page optional wallpaper/glass customization
   document.addEventListener('DOMContentLoaded', () => syncBrandIcons(isDarkNow()));
-  window.SubHubTheme = {
+  window.CFWTheme = {
     apply: applyAppearance,
     get: () => Object.assign({}, T),
     update: (patch) => {
@@ -1118,7 +1118,7 @@
 
   applyAppearance();
 
-  // --- Exact DStatus Top-Right Collapsible Mobile/Tablet Menu (.ds-nav-compact + .ds-nav-sheet) ---
+  // --- Mobile/Tablet Top-Right Collapsible Menu (.ds-nav-compact + .ds-nav-sheet) ---
   let sheetOpen = false;
   let sheetExtrasOpen = false;
   const MENU_SVG = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>';
@@ -1257,7 +1257,7 @@
       body.appendChild(sec);
     }
 
-    // 2. Appearance section (1:1 DStatus segmented modes + collapsible presets/glass)
+    // 2. Appearance section (segmented modes + collapsible presets/glass)
     const lookSec = document.createElement("section");
     lookSec.className = "ds-nav-sheet-section";
     const lookLbl = document.createElement("p");

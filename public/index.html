@@ -11,12 +11,12 @@
     (function () {
       var m = 'system', g = true;
       try {
-        var v3 = JSON.parse(localStorage.getItem('cfw_ds_theme_v3') || localStorage.getItem('subhub_ds_theme_v3') || 'null');
+        var v3 = JSON.parse(localStorage.getItem('cfw_theme_v3') || localStorage.getItem('cfw_ds_theme_v3') || 'null');
         if (v3 && typeof v3 === 'object') {
           if (v3.mode) m = v3.mode;
           if (typeof v3.glass === 'boolean') g = v3.glass;
         } else {
-          var leg = localStorage.getItem('theme') || localStorage.getItem('subhub_theme');
+          var leg = localStorage.getItem('theme');
           if (leg === 'light' || leg === 'dark') m = leg;
         }
       } catch (e) {}
@@ -27,10 +27,10 @@
       if (mc) mc.content = dark ? '#000000' : '#f8f8f9';
     })();
   </script>
-  <link rel="stylesheet" href="./styles.css?v=20261219a" />
-  <script defer src="./theme.js?v=20261219a"></script>
+  <link rel="stylesheet" href="./styles.css?v=20261219b" />
+  <script defer src="./theme.js?v=20261219b"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js"></script>
-  <script defer src="./app.js?v=20261219a"></script>
+  <script defer src="./app.js?v=20261219b"></script>
 </head>
 <body>
   <nav class="ds-nav" data-scroll="fixed">
@@ -210,12 +210,12 @@
 
   <footer class="ds-footer">
     <div class="ds-footer-in">
-      <span>Cloudflare Worker Analytics · DStatus Theme</span>
+      <span>Cloudflare Worker Monitor</span>
       <span id="footerPrivacy" data-i18n="footer_privacy">Worker 名称默认加密脱敏保护</span>
     </div>
   </footer>
 
-  <!-- DStatus Glass Login Modal -->
+  <!-- Glass Login Modal -->
   <div class="modal-backdrop" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle">
     <div class="modal-box">
       <div class="modal-head">

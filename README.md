@@ -1,6 +1,6 @@
 # Cloudflare Worker Monitor
 
-📊 一个采用 **DStatus 统一毛玻璃视觉风格** 的 Cloudflare Worker 用量监控面板。支持按小时聚合请求数、Worker 真实名称加密脱敏保护、可选 Zone 流量统计，由 GitHub Actions 自动驱动并零成本部署至 GitHub Pages。
+📊 一个采用 **现代毛玻璃视觉风格** 的 Cloudflare Worker 用量监控面板。支持按小时聚合请求数、Worker 真实名称加密脱敏保护、可选 Zone 流量统计，由 GitHub Actions 自动驱动并零成本部署至 GitHub Pages。
 
 ![License](https://img.shields.io/github/license/Squarelan/cf-workers-usage)
 ![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/Squarelan/cf-workers-usage/update-stats.yml?label=Update%20Stats)
@@ -8,7 +8,7 @@
 ## ✨ 核心特性
 
 - 🔐 **Worker 名称加密脱敏保护** — 构建时自动将公开 `data.json` 中的 Worker 名称替换为匿名编号（`Worker #1` / `Worker #2`），并使用 `PBKDF2-SHA256 + AES-256-GCM` 加密真实名称映射表；访客无法看到真实服务名，管理员登录后在浏览器本地解密查看。
-- 🧊 **DStatus 毛玻璃视觉体系** — 1:1 统一顶栏/底栏玻璃态、5 套预设配色（Vercel 纯黑 / 石墨深灰 / 经典蓝黑 / 暖黑 / 冷黑）、自定义背景壁纸（亮度/模糊调节）、移动端抽屉菜单。
+- 🧊 **毛玻璃视觉体系** — 顶栏/底栏玻璃态、5 套预设配色（Vercel 纯黑 / 石墨深灰 / 经典蓝黑 / 暖黑 / 冷黑）、自定义背景壁纸（亮度/模糊调节）、移动端抽屉菜单。
 - 📈 **按小时精准聚合** — 使用 Cloudflare GraphQL `datetimeHour` 维度与参数化变量查询，大幅压缩 `data.json` 体积并避免 `limit: 10000` 截断。
 - 📊 **准确的时间桶与补零** — `24h` 严格按本地时区连续 24 小时补零（无跨年排序 Bug），`7d`/`30d` 严格按连续 UTC 日补零，准确区分每小时均/日均请求。
 - 📡 **可选流量双轴展示** — 配置 `CF_ZONE_ID` 后自动展示 Zone 流量与双 Y 轴图表，并增量保留 35 天历史流量；未配置时自动隐藏空白流量轴。
@@ -76,7 +76,7 @@ const DAILY_LIMIT = 100000;
 
 ## 📝 技术栈
 
-- **前端**：HTML + CSS + Vanilla JS + DStatus Theme Engine + [ECharts 5.6](https://echarts.apache.org/) + Web Crypto API
+- **前端**：HTML + CSS + Vanilla JS + [ECharts 5.6](https://echarts.apache.org/) + Web Crypto API
 - **采集与加密**：Node.js 22 原生 `fetch` + `crypto`（零 npm 运行依赖）
 - **CI/CD & 托管**：GitHub Actions + GitHub Pages
 
