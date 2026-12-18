@@ -1,15 +1,20 @@
 {
   "name": "cf-worker-stats",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Cloudflare Worker Statistics Visualization",
   "main": "scripts/fetch-data.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "engines": {
+    "node": ">=20"
   },
-  "keywords": [],
+  "scripts": {
+    "fetch": "node scripts/fetch-data.js"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "analytics",
+    "dashboard"
+  ],
   "author": "",
-  "license": "MIT",
-  "dependencies": {
-    "axios": "^1.6.0"
-  }
+  "license": "MIT"
 }

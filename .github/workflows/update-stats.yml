@@ -1,30 +1,38 @@
 name: Update Worker Stats
+
 on:
   schedule:
     - cron: '0 */1 * * *'
   workflow_dispatch:
+
 permissions:
   contents: write
+
+concurrency:
+  group: update-worker-stats
+  cancel-in-progress: false
+
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
-      # ✅ 新增：从 gh-pages 分支恢复旧的 data.json
-      - name: Restore data.json from gh-pages
+      - name: Restore previous data.json from gh-pages
         run: |
-          git fetch origin gh-pages
-          git checkout origin/gh-pages -- data.json && mv data.json public/data.json || echo "No existing data.json found, starting fresh"
+          mkdir -p public
+          if git fetch --depth=1 origin gh-pages 2>/dev/null && git show origin/gh-pages:data.json > public/data.json 2>/dev/null; then
+            echo "Restored existing data.json from gh-pages"
+          else
+            rm -f public/data.json
+            echo "No existing data.json found, starting fresh"
+          fi
 
       - name: Setup Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: '18'
-
-      - name: Install dependencies
-        run: npm install
+          node-version: '22'
 
       - name: Fetch Data from Cloudflare
         run: node scripts/fetch-data.js
@@ -34,8 +42,9 @@ jobs:
           CF_ZONE_ID: ${{ secrets.CF_ZONE_ID }}
 
       - name: Deploy to GitHub Pages
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
+          force_orphan: true
           cname: cfw-usage.sqdev.dpdns.org
