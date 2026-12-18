@@ -1,21 +1,24 @@
-# Cloudflare Workers Usage Monitor
+# Cloudflare Worker Monitor
 
-📊 用于记录和可视化 Cloudflare Workers 使用额度的监控面板。
+📊 一个现代化、高颜值的 Cloudflare Worker 用量监控面板。支持请求数与流量双维度分析，由 GitHub Actions 自动驱动。
 
-[![Update Worker Stats](https://github.com/AlexJonesCN/cf-workers-usage/actions/workflows/update-stats.yml/badge.svg)](https://github.com/AlexJonesCN/cf-workers-usage/actions/workflows/update-stats.yml)
+![License](https://img.shields.io/github/license/alexjonescn/cf-workers-usage?v=1)
+![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/alexjonescn/cf-workers-usage/update-stats.yml?label=Update%20Stats)
 
-## ✨ 功能特性
+## ✨ 核心特性
 
-- 📈 **实时用量监控** - 自动获取 Cloudflare Workers 调用数据并可视化展示
-- 📊 **额度进度条** - 直观显示今日请求用量占比（基于免费版 100,000 次/天限制）
-- 🕐 **多时间范围** - 支持查看最近 24 小时、7 天、30 天的统计数据
-- 📉 **请求趋势图表** - 使用 ECharts 展示请求数和错误数趋势
-- 🔄 **自动更新** - 通过 GitHub Actions 每 20 分钟自动同步数据
-- 🌐 **GitHub Pages 部署** - 零成本托管，自动部署到 GitHub Pages
+- 📈 **全方位监控** - 同时追踪 **请求数 (Requests)** 和 **流量 (Data Transfer)** 使用情况。
+- 🌍 **双语支持** - 内置中/英双语切换，一键国际化。
+- 🌓 **智能主题** - 自动感应日夜模式 (8:00-20:00)，支持手动切换，配备磨砂玻璃质感 UI。
+- 📊 **交互式图表** - 采用 ECharts 双 Y 轴设计，完美展示请求与流量的关联趋势。
+- 💾 **增量数据存储** - 智能突破 Cloudflare 免费版 API 的 3 天流量查询限制，自动累积并永久保存历史流量数据。
+- ⚡ **零成本部署** - 基于 GitHub Actions 定时抓取，GitHub Pages 免费托管。
 
-## 🖼️ 预览
+## 🖼️ 在线预览
 
-访问在线演示：[workers-usage.265209.xyz](https://workers-usage.265209.xyz)
+访问演示站点：[workers-usage.265209.xyz](https://workers-usage.265209.xyz)
+
+> *提示：首次部署后，流量数据仅显示最近 3 天。随着时间推移，系统会自动累积历史数据，最终形成完整的月度/年度流量曲线。*
 
 ## 🚀 快速开始
 
@@ -23,68 +26,60 @@
 
 点击右上角的 **Fork** 按钮将仓库复制到你的账户下。
 
-### 2. 配置 Cloudflare API 凭据
+### 2. 获取 Cloudflare 凭据
 
-在你 Fork 的仓库中，进入 **Settings** → **Secrets and variables** → **Actions**，添加以下两个 Repository Secrets：
+你需要获取以下三个信息：
 
-| Secret 名称 | 说明 |
-|-------------|------|
-| `CF_ACCOUNT_ID` | Cloudflare 账户 ID，可在 Cloudflare Dashboard 右侧边栏找到 |
-| `CF_API_TOKEN` | Cloudflare API Token，需要 `Account Analytics: Read` 权限 |
+1.  **Account ID**: 在 Cloudflare Dashboard 首页右下角可以找到。
+2.  **Zone ID**: 点击你的域名，在右侧边栏向下滚动可以找到（用于获取流量数据）。
+3.  **API Token**: 需要特定的读取权限。
 
-#### 创建 API Token
+#### 🔑 如何创建正确的 API Token
 
-1. 登录 [Cloudflare Dashboard](https://dash.cloudflare.com/)
-2. 进入 **My Profile** → **API Tokens**
-3. 点击 **Create Token**
-4. 使用 **Custom token** 模板
-5. 添加以下权限：
-   - **Account** → **Account Analytics** → **Read**
-6. 完成创建并复制 Token
+1.  登录 [Cloudflare Profile > API Tokens](https://dash.cloudflare.com/profile/api-tokens)。
+2.  点击 **Create Token** -> 选择 **Custom token** (自定义令牌)。
+3.  配置以下权限（Permissions）：
+    * **Account** -> **Account Analytics** -> **Read** (用于获取 Worker 请求数)
+    * **Zone** -> **Analytics** -> **Read** (用于获取域名流量数据)
+4.  完成创建并复制 Token。
 
-### 3. 启用 GitHub Pages
+### 3. 配置 GitHub Secrets
 
-1. 进入仓库的 **Settings** → **Pages**
-2. 在 **Source** 下选择 `gh-pages` 分支
-3. 保存设置
+进入你 Fork 的仓库，点击 **Settings** → **Secrets and variables** → **Actions**，添加以下 Repository Secrets：
 
-### 4. 手动触发首次运行
+| Secret 名称 | 必填 | 说明 |
+|-------------|------|------|
+| `CF_ACCOUNT_ID` | ✅ | Cloudflare 账户 ID |
+| `CF_API_TOKEN` | ✅ | 刚才创建的 API Token |
+| `CF_ZONE_ID` | ❌ | 你的域名 Zone ID (如果不填，将无法展示流量数据) |
 
-1. 进入 **Actions** 标签页
-2. 选择 **Update Worker Stats** 工作流
-3. 点击 **Run workflow** 手动触发
+### 4. 启用 GitHub Pages
 
-## 📁 项目结构
+1.  进入仓库的 **Settings** → **Pages**。
+2.  在 **Source** 下选择 `gh-pages` 分支（如果还没有该分支，请先执行下一步手动运行一次 Action）。
+3.  保存设置。
 
-```
-cf-workers-usage/
-├── . github/
-│   └── workflows/
-│       └── update-stats.yml    # GitHub Actions 工作流配置
-├── public/
-│   └── index.html              # 前端监控面板页面
-├── scripts/
-│   └── fetch-data.js           # 数据获取脚本
-└── package.json
-```
+### 5. 初始化运行
 
-## ⚙️ 工作原理
+1.  进入 **Actions** 标签页。
+2.  选择 **Update Worker Stats** 工作流。
+3.  点击 **Run workflow** 手动触发首次运行。
+4.  等待运行成功（显示绿色 ✅），稍后访问你的 GitHub Pages 链接即可看到面板。
 
-1. **数据获取** - `fetch-data.js` 通过 Cloudflare GraphQL API 获取过去 30 天的 Workers 调用统计
-2. **自动更新** - GitHub Actions 每 20 分钟执行一次数据同步
-3. **数据存储** - 获取的数据保存为 `data.json` 文件
-4. **页面展示** - `index.html` 加载 JSON 数据并使用 ECharts 进行可视化
-5. **自动部署** - 使用 `peaceiris/actions-gh-pages` 自动部署到 GitHub Pages
+## ⚙️ 自动更新机制
 
-## 🔧 自定义配置
+- **频率**: 默认每小时更新一次 (`cron: '0 */1 * * *'`)。
+- **流量数据策略**:
+    - Cloudflare 免费版 API 仅允许查询最近 3 天的流量数据。
+    - 本项目的脚本 (`fetch-data.js`) 实现了**智能合并算法**：每次运行时，它会读取现有的 `data.json`，将新获取的 3 天数据与历史数据合并并去重。
+    - **即使 API 有限制，你的面板也能拥有长期的流量历史记录！**
 
-### 修改更新频率
+## 🔧 高级配置
 
-编辑 `.github/workflows/update-stats. yml` 中的 cron 表达式：
-
-```yaml
-schedule:
-  - cron: '*/20 * * * *'  # 每 20 分钟运行一次
+### 修改每日额度
+默认基于 Cloudflare 免费计划的 100,000 次请求/天。如需修改，请编辑 `public/index.html`：
+```javascript
+const DAILY_LIMIT = 100000; // 修改为你需要的数值
 ```
 
 ### 自定义域名
@@ -100,14 +95,6 @@ schedule:
     cname: your-custom-domain.com  # 修改为你的域名
 ```
 
-### 修改每日额度限制
-
-在 `public/index.html` 中找到并修改：
-
-```javascript
-const DAILY_LIMIT = 100000;  // 修改为你的计划额度
-```
-
 ## 📝 技术栈
 
 - **前端**: HTML + CSS + JavaScript + [ECharts](https://echarts.apache.org/)
@@ -117,7 +104,7 @@ const DAILY_LIMIT = 100000;  // 修改为你的计划额度
 
 ## 📜 许可证
 
-ISC License
+MIT License
 
 ## 🤝 贡献
 
